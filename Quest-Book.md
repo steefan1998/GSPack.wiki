@@ -1,4 +1,4 @@
-GSPack's quest book (FTB Quests) has **1,237 quests** in **21 chapters**, all in English. It's your guide through the pack: every chapter explains a mod step by step, from the first item to its endgame.
+GSPack's quest book (FTB Quests) has **1,316 quests** in **25 chapters**, all in English. It's your guide through the pack: every chapter explains a mod step by step, from the first item to its endgame.
 
 ## How quests work
 
@@ -34,25 +34,29 @@ Finished quests give XP, items or a roll on a **reward table**. Click a reward t
 
 | Group | Chapter | Quests | What it covers |
 |---|---|---|---|
-| Start | Welcome to GSPack | 8 | How the quest book, rewards and the pack work |
+| Start | Welcome to GSPack | 9 | How the quest book, rewards and the pack work |
 | Start | Getting Started | 52 | Vanilla progression: first tools, the Nether, the End, the Wither |
 | Technology | Mekanism | 79 | Ore processing up to 5x, power, logistics, reactors, the MekaSuit, Mekanism Extras tiers |
-| Technology | Applied Energistics 2 | 65 | Digital storage, channels, autocrafting, P2P, Advanced AE |
+| Technology | Applied Energistics 2 | 77 | Digital storage, channels, autocrafting, P2P, Advanced AE and the AE2 add-ons |
 | Technology | Oritech | 65 | Animated machines, addons, lasers, augments, particle physics |
 | Technology | Tinkers' Construct | 43 | The smeltery, casting, modular tools and alloys |
 | Technology | LTX Industries | 51 | Chemistry, ore processing, fabrication, turrets, Epsilon gear |
+| Technology | Railcraft Reborn | 19 | Steel, tracks, steam boilers, locomotives and signals |
+| Technology | Utilities | 9 | Time in a Bottle, Pylons, Dark Utilities, Energy Meter |
 | Magic & Farming | Mystical Agriculture | 45 | Essence tiers, the Infusion Altar, gear and Awakening |
 | Magic & Farming | Seed Codex | 137 | A quest for every seed you can grow in GSPack |
 | Magic & Farming | Apotheosis | 51 | Enchanting stats, affix loot, gems, adventure, spawners |
 | Magic & Farming | Thaumaturge | 68 | Aspects, vis, essentia, infusion, golems and the eldritch |
-| Magic & Farming | Equivox | 50 | EMC, transmutation, Dark and Red Matter |
+| Magic & Farming | Equivox | 49 | EMC, transmutation, Dark and Red Matter |
+| Magic & Farming | Roots Classic | 16 | Herbs, powders, spells and rituals |
+| Magic & Farming | EvilCraft | 18 | Blood, spirits, werewolves and brooms |
 | Exploration | Allthemodium | 39 | Allthemodium, Vibranium and Unobtainium, the Mining Dimension, The Other and The Beyond |
 | Exploration | Aquaculture 2 | 49 | Rods, tackle, bait and fish from every biome |
 | Exploration | The Aether II | 76 | Floating islands, metals, creatures, ruins and biomes |
 | Exploration | The Twilight Forest | 72 | The boss path from the Naga to the Snow Queen and beyond |
 | Exploration | Stellaris | 70 | Fuel, space suits, rockets, orbit and the Moon |
 | Exploration | Dungeons & Structures | 98 | Dungeons, temples, towns and ruins from the worldgen mods |
-| Storage & Building | Storage | 58 | Sophisticated Storage, backpacks, drawers, Tom's Storage, pipes and magnets |
+| Storage & Building | Storage | 63 | Sophisticated Storage, backpacks, drawers, Tom's Storage, pipes, magnets, DimStorage and compressed blocks |
 | Storage & Building | Building | 36 | Construction tools, Macaw's furniture, roofs and windows, Rechiseled, FramedBlocks |
 | Endgame | Endgame: Infinity | 25 | The five cores, the Creative Singularity, creative items, the Trophy of Infinity |
 

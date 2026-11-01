@@ -9,7 +9,7 @@ Chapters marked with **Endgame** have quests that unlock one of the five endgame
 ## Start
 
 ### Welcome to GSPack
-How the quest book, rewards, JEI, teams, maps and the main quality-of-life mods work. Ends with **Where Do I Start?**, a suggested route through the pack.
+How the quest book, rewards, JEI, teams, maps (JourneyMap and FTB Chunks), graves and the main quality-of-life mods work. Ends with **Where Do I Start?**, a suggested route through the pack.
 
 ### Getting Started
 *Sections: First Day · Iron Age · Diamonds & Enchanting · The Nether · The End · Exploration*
@@ -40,11 +40,13 @@ Tip: the pack has both Mekanism and AllTheOres osmium. They work the same in rec
 **Endgame:** *To Infinity* (Infinite tier) and *Supercritical Phase Shifter* unlock the Technological Core.
 
 ### Applied Energistics 2 · Endgame
-*Sections: Quartz & Meteorites · Inscriber · The Network · Storage · Terminals & Devices · Autocrafting · Wireless · P2P & Quantum · Advanced AE* · [Mod wiki](https://guide.appliedenergistics.org/)
+*Sections: Quartz & Meteorites · Inscriber · The Network · Storage · Terminals & Devices · Autocrafting · Wireless · P2P & Quantum · Advanced AE · AE2 Add-ons* · [Mod wiki](https://guide.appliedenergistics.org/)
 
 Certus quartz and meteorites, the four inscriber presses, processors, the ME Controller, channels, storage cells, terminals, buses and interfaces. Then **autocrafting** (patterns, crafting CPUs, molecular assemblers), wireless terminals, P2P tunnels, quantum bridges and spatial storage.
 
 Add-ons covered: Applied Mekanistics (store Mekanism chemicals), Applied Oritech (connect Oritech machines), ME Requester, Polymorphic AE2 and **Advanced AE** (quantum processors, the Quantum Computer and Quantum Armor).
+
+The **AE2 Add-ons** section covers **ExtendedAE** (extended devices and the Assembler Matrix), **Applied Flux** (FE energy in the network), the **Infinity Booster** (unlimited wireless range), **Ender Drives**, **Replication** with **Applied Replicatics**, and **Applied Thaumaturge** (essentia in the network).
 
 **Endgame:** *Advanced AE* unlocks the Technological Core.
 
@@ -64,6 +66,16 @@ The Part Builder and Tinker Station, the smeltery and foundry, casting, modifier
 *Sections: Getting Started · Ore Processing · Chemistry · Circuits & Fabrication · Gear & Defense* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/ltx-industries)
 
 New metals and slatesteel, digital furnaces, a multi-step ore processing line (crushed, washed, chunks, crystals, solutions), the Chem Lab and acids, T1 to T5 circuits, the Fabricator, Epsilon tools, Wonderland armor and turrets. Ends with **LTX Engineer** (an Infinite Energy Cell Array).
+
+### Railcraft Reborn
+*Sections: Steel · Tracks · Trains* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/railcraft-reborn)
+
+Real railways: a Coke Oven and Blast Furnace for steel, the Rolling Machine for rails, reinforced and high-speed track, track kits, item loaders, a steam boiler, steam and electric locomotives, signals, the Tunnel Bore and the World Spike chunk loader.
+
+### Utilities
+*Sections: Gadgets · Pylons · Dark Utilities*
+
+Handy gadgets from several small mods: **Time in a Bottle** (speed up machines and crops), the **Energy Meter**, **Pylons** (harvester, infusion, interdiction and expulsion pylons) and **Dark Utilities** (vector plates, damage plates and mob filters for mob farms).
 
 ---
 
@@ -101,6 +113,16 @@ Vis crystals, Salis Mundus and the Thaumonomicon; research, wands and the aura; 
 Equivalent exchange: every item has an **EMC** value. Burn items into EMC at the Transmutation Table and create anything you've learned. Covers the Philosopher's Stone, condensers, collectors and relays, Klein Stars, **Dark Matter** and **Red Matter** gear, rings and Gem Armor.
 
 **Endgame:** *Red Matter* unlocks the Arcane Core.
+
+### Roots Classic
+*Sections: Herbalism · Spells · Rituals · Gear* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/roots-classic)
+
+Druid magic. Peel bark with the Bark Knife, gather herbs, and grind them into powders with the Mortar & Pestle. Spell Powder on the Imbuer makes a Staff that casts that spell. Rituals at the Altar, with a Brazier and standing stones, make living tools and Sylvan and Wildwood armor. The **Runic Tablet** is the in-game guide.
+
+### EvilCraft
+*Sections: The First Age · Blood · Spirits & Monsters · Power* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/evilcraft) · [Mod wiki](https://github.com/CyclopsMC/EvilCraft/wiki)
+
+Dark magic with blood. Mine Dark Gems, then get the guide book **Origins of Darkness**: feed a Darkened Apple to an animal and throw a book at the anomaly. Collect blood with the Blood Extractor, use it in the Blood Infuser, catch Vengeance Spirits for the Spirit Furnace, hunt werewolves and fly on a broom.
 
 ---
 
@@ -171,9 +193,11 @@ Tip: Nature's Compass and Explorer's Compass make these much easier to find.
 ## Storage & Building
 
 ### Storage
-*Sections: Sophisticated Storage · Backpacks · Drawers · Storage Networks · Pipes & Magnets*
+*Sections: Sophisticated Storage · Backpacks · Drawers · Storage Networks · Pipes & Magnets · Dimensional & Compressed*
 
 Sophisticated chests, barrels and their tiers, upgrades and the storage controller; Sophisticated Backpacks and their upgrades; Storage Drawers and Functional Storage; Tom's Simple Storage terminals; Pipez and Simple Magnets. **Ready for More?** points you to AE2 when you outgrow simple storage. Allthemodium stack upgrades for chests and backpacks are covered too.
+
+The last section adds **DimStorage** (chests and tanks that share their contents by frequency, even across dimensions) and **All The Compressed** (9 blocks into 1, up to 9x).
 
 ### Building
 *Sections: Build Tools · Furniture & Lights · Structure · Decoration*

@@ -12,7 +12,8 @@ The repository holds everything except the mod jars: configs, the quest book, Ku
 | `tools/content/` | The quest book source: one script per chapter |
 | `modlists/` | A snapshot of all mods per pack version (`<version>.json`) |
 | `MODS.md` | Generated list of every mod and version |
-| `MOD-CHANGELOG.md` | Mod changes per pack version |
+| `CHANGELOG.md` | What changed per version (quests, KubeJS, tools), written by hand |
+| `MOD-CHANGELOG.md` | Mod changes per pack version, generated |
 
 ## Tools
 
@@ -21,6 +22,7 @@ All tools are PowerShell scripts. Run them from the repository root:
 | Script | What it does |
 |---|---|
 | `tools/build-quests.ps1` | Builds the quest book from `tools/content/` |
+| `tools/sync-to-instance.ps1` | Installs the quest book and KubeJS from the repo into an instance (`-WhatIf` to preview) |
 | `tools/sync-from-instance.ps1` | Copies `config/` and `kubejs/` from your instance into the repo and refreshes `MODS.md` |
 | `tools/track-mods.ps1` | Saves a mod snapshot for a version and updates `MOD-CHANGELOG.md` |
 | `tools/make-item-textures.ps1` | Generates the endgame item textures |
@@ -48,7 +50,7 @@ powershell -ExecutionPolicy Bypass -File tools\build-quests.ps1 -ItemList ids.tx
 | File | Contents |
 |---|---|
 | `00_tables.ps1` | Chapter groups and reward tables |
-| `01_welcome.ps1` … `18_ltx.ps1` | One file per chapter |
+| `01_welcome.ps1` … `22_utilities.ps1` | One file per chapter |
 | `99_decor.ps1` | Chapter colours and section labels for the banners |
 
 ### Quest syntax
@@ -75,25 +77,33 @@ Q 'iron' 'Iron Age' 'minecraft:iron_ingot*16' 'furnace' 'xp:50;table:common' -de
 
 Quest IDs are derived from the chapter and quest keys, so **rebuilding keeps player progress** as long as you don't rename keys. The layout is automatic: the column is the dependency depth, and the row is the nearest free slot to the average row of the parents.
 
+**Tip:** a build rewrites *every* chapter. Chapters that were saved by the game (after `sync-from-instance`) can hold settings the build script doesn't write, such as `hide_tooltip` on reward tables. After a build, keep only the chapters you changed and restore the rest with `git checkout -- <file>`.
+
 ## Syncing with an instance
 
+The sync scripts and `track-mods.ps1` use the **GSPack Dev Build** instance (`D:\CurseForge\Instances\GSPack Dev Build`) by default. Pass `-Instance <path>` for another one.
+
 ```powershell
-# Copy config/ and kubejs/ from your instance into this repo and refresh MODS.md
-powershell -ExecutionPolicy Bypass -File tools\sync-from-instance.ps1 -Instance "D:\MinecraftModpacks\Instances\GSPack"
+# Install the quest book and KubeJS from this repo into the instance
+powershell -ExecutionPolicy Bypass -File tools\sync-to-instance.ps1
+
+# Copy config/ and kubejs/ from the instance into this repo and refresh MODS.md
+powershell -ExecutionPolicy Bypass -File tools\sync-from-instance.ps1
 ```
 
-To install the repo's files into an instance, copy `config/` and `kubejs/` into the instance folder. Then run `/ftbquests reload` in-game and press F3 + T to reload textures.
+After installing, run `/ftbquests reload` in-game and press F3 + T to reload textures. Restart the game if KubeJS startup scripts changed.
 
 ## Releasing a new version
 
 1. Update the mods in your instance and sync: `tools\sync-from-instance.ps1`.
 2. Track the mod changes:
    ```powershell
-   powershell -ExecutionPolicy Bypass -File tools\track-mods.ps1 -Version 0.2
+   powershell -ExecutionPolicy Bypass -File tools\track-mods.ps1 -Version 0.3
    ```
-   This saves `modlists/0.2.json` and adds what was added, removed and updated to `MOD-CHANGELOG.md`.
+   This saves `modlists/0.3.json` and adds what was added, removed and updated to `MOD-CHANGELOG.md`.
 3. Rebuild the quest book if you changed `tools/content/`.
-4. Export the pack and upload it to CurseForge.
-5. Update the [Mod List](Mod-List) page of this wiki from the new `modlists/<version>.json`.
+4. Add a section for the version to `CHANGELOG.md`: new and changed quest chapters, KubeJS and tool changes.
+5. Export the pack and upload it to CurseForge.
+6. Update the [Mod List](Mod-List) page of this wiki from the new `modlists/<version>.json`.
 
 Server owners then rebuild their server with [GSPackServerInstaller](Server-Setup), which picks up the new version from CurseForge.

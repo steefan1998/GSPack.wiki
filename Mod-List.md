@@ -1,4 +1,4 @@
-GSPack 0.1 has **240 mods**. This wiki only covers what GSPack adds or changes. For how a mod itself works, follow its link below to the mod's own wiki or CurseForge page.
+GSPack 0.2 has **274 mods**. This wiki only covers what GSPack adds or changes. For how a mod itself works, follow its link below to the mod's own wiki or CurseForge page.
 
 - **Wiki / docs**: the mod's official wiki or documentation, where there is one.
 - **CurseForge**: the CurseForge project of the exact mod that's in the pack.
@@ -6,25 +6,33 @@ GSPack 0.1 has **240 mods**. This wiki only covers what GSPack adds or changes. 
 
 Several mods are ports to Minecraft 26.1 by other authors (for example the *Version Locked* Mekanism builds and *Continuum Construct*, the Tinkers' Construct port). The original mod's documentation still applies to them, with small differences.
 
-This page is generated from `modlists/0.1.json`. The exact jar file names are in [MODS.md](https://github.com/steefan1998/GSPack/blob/main/MODS.md).
+This page is generated from `modlists/0.2.json`. The exact jar file names are in [MODS.md](https://github.com/steefan1998/GSPack-config/blob/main/MODS.md).
 
-## Technology (39)
+## Technology (51)
 
 | Mod | Version | Docs | Project page |
 |---|---|---|---|
 | Advanced AE | 26.1.7 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/advancedae) |
 | AE2WTLib | 26.1.2-beta |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2-wireless-terminals) |
+| AEInfinityBooster | 2.1.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aeinfinitybooster) |
 | Applied Energistics 2 | 26.1.13-beta | [Wiki / docs](https://guide.appliedenergistics.org/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2) |
 | Applied Mekanistics: Version Locked | 1.6.0-port1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-mekanistics-version-locked) |
-| Applied Oritech | 1.0.4+26.1.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-oritech) |
+| Applied Oritech | 1.0.5+26.1.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-oritech) |
+| Applied Replicatics | 26.1-1.0.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-replicatics) |
+| Applied Thaumaturge | 1.0.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-thaumaturge) |
+| AppliedFlux | 26.1-1.0.4-neoforge |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-flux) |
 | Building Gadgets 2 | 26.1.2.3 | [Wiki / docs](https://github.com/Direwolf20-MC/BuildingGadgets/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/building-gadgets) |
 | Charging Gadgets | 1.16.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/charging-gadgets) |
 | Continuum Construct (Tinkers' Construct port) | 3.12.7 | [Wiki / docs](https://slimeknights.github.io/docs/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/continuum-tinker) |
+| DarkUtilities | 26.1.2.2 | [Wiki / docs](https://github.com/Darkhax-Minecraft/Dark-Utilities/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dark-utilities) |
 | ElevatorMod | 26.1-1.16.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator) |
+| Ender Drives |  | [Wiki / docs](https://github.com/STS15/enderdrives/wiki/The-Database-%E2%80%90-EnderDB) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/enderdrives) |
 | Ender IO | 9.0.6-alpha | [Wiki / docs](http://enderio.com) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ender-io) |
 | Enderio Capacitor Additions | 3.0.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/allthemodium-enderio-capacitor-additions) |
 | Enderio Grindingball Additions | 3.0.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ender-io-grinding-ball-additions) |
+| Energy Meter | 26.1.2-0.6.0 | [Wiki / docs](https://docs.almostreliable.com/energymeter) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/energymeter) |
 | Extended Crafting | 8.0.3 | [Wiki / docs](https://blakesmods.com/wiki/extendedcrafting) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extended-crafting) |
+| ExtendedAE | 26.1-1.0.5-neoforge |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ex-pattern-provider) |
 | Generator Galore | 26.1.2-1.8.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/generatorgalore) |
 | Hostile Neural Networks | 7.0.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/hostile-neural-networks) |
 | Iron Furnaces | 4.4.2 | [Wiki / docs](https://github.com/Qelifern/IronFurnaces/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iron-furnaces) |
@@ -47,12 +55,16 @@ This page is generated from `modlists/0.1.json`. The exact jar file names are in
 | Polymorphic Extended Crafting | 1.0.4 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/polymorphic-extended-crafting) |
 | Polymorphic Tinkers | 1.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/polymorphic-tinkers) |
 | Powah | 7.0.4-alpha |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/powah-rearchitected) |
+| Pylons | 6.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pylons) |
+| Railcraft Reborn | 1.4.9 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/railcraft-reborn) |
+| Replication | 26.1.2-1.2.8 | [Wiki / docs](https://github.com/Buuz135/Replication/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/replication) |
 | RFToolsBase | 26.1.2-7.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rftools-base) |
 | RFToolsBuilder | 26.1.2-8.0.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rftools-builder) |
 | RFToolsPower | 26.1.2-8.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rftools-power) |
+| Time In A Bottle | 8.0.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/time-in-a-bottle) |
 | Universal Sawmill | 26.1.2-1.9.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sawmill) |
 
-## Magic (12)
+## Magic (15)
 
 | Mod | Version | Docs | Project page |
 |---|---|---|---|
@@ -63,10 +75,13 @@ This page is generated from `modlists/0.1.json`. The exact jar file names are in
 | Artifacts | 15.1.3 | [Wiki / docs](https://github.com/ochotonida/artifacts/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/artifacts) |
 | Baubley Heart Canisters | 26.1.2-1.8.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/baubley-heart-canisters) |
 | Equivox | 1.4.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/equivox) |
+| EvilCraft | 1.2.109 | [Wiki / docs](https://github.com/CyclopsMC/EvilCraft/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/evilcraft) |
 | Gateways To Eternity | 6.0.2 | [Wiki / docs](https://gist.github.com/Shadows-of-Fire/a45a2742b7a0842c50738d3df3ce8148) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gateways-to-eternity) |
 | Occultism | 1.259.0 | [Wiki / docs](https://minecraftoccultism.fandom.com/wiki/Minecraft-occultism) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism) |
 | Potentials | 0.11.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/potentials) |
+| PotionsMaster | 2.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/potionsmaster) |
 | Reliquary Reincarnations | 2.0.94 | [Wiki / docs](https://github.com/P3pp3rF1y/Reliquary/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reliquary-reincarnations) |
+| Roots Classic | 26.1.2-1.6.7 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/roots-classic) |
 | Thaumaturge | 1.0.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/thaumaturge) |
 
 ## Farming & Food (10)
@@ -84,7 +99,7 @@ This page is generated from `modlists/0.1.json`. The exact jar file names are in
 | Mystical Customization | 7.0.0 | [Wiki / docs](https://blakesmods.com/docs/mysticalcustomization) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mystical-customization) |
 | Spice of Life: Carrot Edition | 1.19.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/spice-of-life-carrot-edition) |
 
-## Dimensions & Exploration (15)
+## Dimensions & Exploration (17)
 
 | Mod | Version | Docs | Project page |
 |---|---|---|---|
@@ -96,12 +111,14 @@ This page is generated from `modlists/0.1.json`. The exact jar file names are in
 | Explorer's Compass | 26.1-3.3.0-neoforge |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/explorers-compass) |
 | Goblin Traders | 1.12.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/goblin-traders) |
 | Immersive Aircraft | 1.7.0+26.1.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft) |
+| Living Things | 26.1.2-2.3.2 | [Wiki / docs](https://github.com/tristankechlo/LivingThings/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/living-things) |
 | Lootr | 1.23.38.123 | [Wiki / docs](https://github.com/noobanidus/Lootr/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lootr) |
 | Nature's Compass | 26.1-3.3.0-neoforge |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/natures-compass) |
 | NetherPortalFix | 26.1.0.1 | [Wiki / docs](https://mods.twelveiterations.com/minecraft/netherportalfix) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/netherportalfix) |
 | Stellaris | 2.0.10 | [Wiki / docs](https://st0x0ef.github.io/stellaris/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stellaris) |
 | The Aether II | 1.0-alpha.4.1 | [Wiki / docs](https://aether.wiki.gg/wiki/Aether_Wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aether-ii) |
 | The Twilight Forest | 4.9.3817 | [Wiki / docs](https://twilightforest.fandom.com/wiki/Twilight_Forest_Wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) |
+| Variants&Ventures | 1.0.29 | [Wiki / docs](https://github.com/Faboslav/variants-and-ventures/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures) |
 | Waystones | 26.1.2.16 | [Wiki / docs](https://mods.twelveiterations.com/minecraft/waystones) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waystones) |
 
 ## World Generation & Structures (23)
@@ -132,10 +149,12 @@ This page is generated from `modlists/0.1.json`. The exact jar file names are in
 | YUNG's Cave Biomes | 26.1.2-NeoForge-4.1.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/yungs-cave-biomes) |
 | YUNG's Extras | 26.1.2-NeoForge-6.1.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/yungs-extras) |
 
-## Storage (12)
+## Storage (14)
 
 | Mod | Version | Docs | Project page |
 |---|---|---|---|
+| AllTheCompressed | 5.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/allthecompressed) |
+| DimStorage | 10.0.2 | [Wiki / docs](https://github.com/Edivad99/DimStorage/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dimstorage) |
 | Functional Storage | 26.1.2-1.6.4 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/functional-storage) |
 | Simple Magnets | 1.1.12 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/simple-magnets) |
 | Sophisticated Backpack Allthemodium Upgrade | 3.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpack-allthemodium-tier) |
@@ -149,10 +168,11 @@ This page is generated from `modlists/0.1.json`. The exact jar file names are in
 | Tom's Simple Storage Mod | 2.10.3 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/toms-storage) |
 | Trash Cans | 1.1.2+a |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/trash-cans) |
 
-## Building & Decoration (15)
+## Building & Decoration (16)
 
 | Mod | Version | Docs | Project page |
 |---|---|---|---|
+| Chimes | 2.1.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chimes) |
 | Construction Sticks | 3.2.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/construction-sticks) |
 | FramedBlocks | 11.4.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/framedblocks) |
 | Macaw's Bridges | 3.1.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/macaws-bridges) |
@@ -169,11 +189,12 @@ This page is generated from `modlists/0.1.json`. The exact jar file names are in
 | Macaw's Windows | 2.4.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/macaws-windows) |
 | Rechiseled | 1.2.6 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled) |
 
-## Quests, Teams & Server Tools (14)
+## Quests, Teams & Server Tools (17)
 
 | Mod | Version | Docs | Project page |
 |---|---|---|---|
 | Almanac | 1.26.10.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/almanac-lib) |
+| AppliedJS | 26.1-1.0.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/appliedjs) |
 | e4mc | 6.2.3 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/e4mc) |
 | FTB Backups 3 | 26.1.2.2 | [Wiki / docs](https://docs.feed-the-beast.com/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-backups-3) |
 | FTB Chunks | 26.1.2.10 | [Wiki / docs](https://docs.feed-the-beast.com/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge) |
@@ -183,7 +204,9 @@ This page is generated from `modlists/0.1.json`. The exact jar file names are in
 | FTB Ranks | 26.1.2.4 | [Wiki / docs](https://docs.feed-the-beast.com/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-ranks-forge) |
 | FTB Teams | 26.1.2.4 | [Wiki / docs](https://docs.feed-the-beast.com/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) |
 | FTB Ultimine | 26.1.2.6 | [Wiki / docs](https://docs.feed-the-beast.com/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge) |
-| KubeJS | 26.1.2-8.0.7 | [Wiki / docs](https://kubejs.com/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs) |
+| FTB XMod Compat | 26.1.2.5 | [Wiki / docs](https://go.ftb.team/docs-xmod) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) |
+| KubeJS | 26.1.2-8.0.8 | [Wiki / docs](https://kubejs.com/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs) |
+| Leaderboards | 2.0.4 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/leaderboards) |
 | LetMeDespawn | 1.26.10.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/let-me-despawn) |
 | No Chat Reports | 26.1-v2.19.0 | [Wiki / docs](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) |
 | spark | 1.10.187 | [Wiki / docs](https://spark.lucko.me/docs) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/spark) |
@@ -226,24 +249,24 @@ This page is generated from `modlists/0.1.json`. The exact jar file names are in
 | Colorful Hearts | 26.1.2.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/colorful-hearts) |
 | Configured | 2.7.5 | [Wiki / docs](https://github.com/fooeyround/Configured/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/configured) |
 | Controlling | 26.1.2.7 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/controlling) |
+| Corail Tombstone | 9.8.5 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/corail-tombstone) |
 | Default Options | 26.1.2.2 | [Wiki / docs](https://mods.twelveiterations.com/minecraft/default-options) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/default-options) |
 | Entity Model Features | 3.3.12 | [Wiki / docs](https://github.com/Traben-0/Entity_Model_Features/blob/master/FEATURES.md) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/entity-model-features) |
 | Entity Texture Features | 7.2.6 | [Wiki / docs](https://github.com/Traben-0/Entity_Texture_Features/blob/master/.github/README.md) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric) |
 | Extreme Sound Muffler | 4.04 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler) |
 | FancyMenu | 3.9.14 | [Wiki / docs](https://docs.fancymenu.net) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fancymenu) |
 | Immersive Screens | 0.4.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-screens-animated-halloween-hologram-gui) |
+| Journeymap | 26.1.2-6.0.10 | [Wiki / docs](http://journeymap.info) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/journeymap) |
 | Just Zoom | 3.1.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-zoom) |
 | Leaves Be Gone | 26.1.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/leaves-be-gone) |
 | MmmMmmMmmMmm | 26.1.2-3.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm) |
 | Mouse Tweaks | 2.31 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) |
-| NotEnoughAnimations | 1.12.5 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/not-enough-animations) |
+| NotEnoughAnimations | 1.12.7 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/not-enough-animations) |
 | Pick Up Notifier | 26.1.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pick-up-notifier) |
 | Shogi | 26.1.2.12 | [Wiki / docs](https://shogi.twelveiterations.com/guides) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/shogi) |
 | Sky Aesthetics | 2.2.0 | [Wiki / docs](https://tathandev.github.io/SkyAesthetics/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sky-aesthetics) |
 | Toast Control | 10.0.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/toast-control) |
 | TrashSlot | 26.1.2.4 | [Wiki / docs](https://mods.twelveiterations.com/minecraft/trashslot) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/trashslot) |
-| Xaero's Minimap | 26.6.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) |
-| Xaero's World Map | 1.47.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map) |
 | YUNG's Menu Tweaks | 26.1.2-NeoForge-3.1.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/yungs-menu-tweaks) |
 
 ## Performance & Fixes (19)
@@ -270,7 +293,7 @@ This page is generated from `modlists/0.1.json`. The exact jar file names are in
 | Sodium | 0.9.2+mc26.1.2 | [Wiki / docs](https://github.com/CaffeineMC/sodium/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sodium) |
 | Sodium Extra | 0.9.5+mc26.1.2 | [Wiki / docs](https://github.com/FlashyReese/sodium-extra-fabric/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) |
 
-## Libraries & APIs (33)
+## Libraries & APIs (44)
 
 Libraries other mods need. You never interact with these directly.
 
@@ -278,30 +301,41 @@ Libraries other mods need. You never interact with these directly.
 |---|---|---|---|
 | Architectury | 20.1.17 | [Wiki / docs](https://docs.architectury.dev/plugin:get_started) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/architectury-api) |
 | Athena | 4.7.3 | [Wiki / docs](https://wiki.terrarium.earth/athena) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/athena) |
+| Bad Packets | 0.12.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/badpackets) |
+| BaguetteLib | 2.0.7 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/baguettelib) |
 | Balm | 26.1.2.15 | [Wiki / docs](https://balm.twelveiterations.com/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/balm) |
+| Bookshelf | 26.1.2.15 | [Wiki / docs](https://docs.darkhax.net/mods/bookshelf?curseforge) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/bookshelf) |
 | Cloth Config v26.1 API | 26.1.154 | [Wiki / docs](https://shedaniel.gitbook.io/cloth-config/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cloth-config) |
 | Continuum Core (Mantle port) | 1.12.3 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/continuum-mantle) |
 | Cristel Lib | 3.1.13 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cristel-lib) |
 | Cucumber Library | 9.0.7 | [Wiki / docs](https://blakesmods.com/wiki/cucumber) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cucumber) |
 | Curios API | 15.0.0+26.1.2 | [Wiki / docs](https://docs.illusivesoulworks.com/category/curios) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/curios) |
+| Cyclops Core | 1.31.4 | [Wiki / docs](https://github.com/CyclopsMC/CyclopsCore/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cyclops-core) |
+| EdivadLib | 4.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/edivadlib) |
 | ExoConfig | 0.3.6 | [Wiki / docs](https://github.com/TathanDev/ExoConfig/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exoconfig) |
 | Framework | 0.13.23 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/framework) |
 | Fusion | 1.3.16 | [Wiki / docs](https://github.com/Sinhika/Fusion/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures) |
 | GeckoLib 5 | 5.5.2 | [Wiki / docs](https://github.com/bernie-g/geckolib/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/geckolib) |
+| Glodium | 26.1-1.2-neoforge |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/glodium) |
 | Iceberg | 1.4.1.2 | [Wiki / docs](https://github.com/AHilyard/Iceberg/wiki/Item-Selectors-Documentation) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iceberg) |
 | Konkrete | 1.10.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/konkrete) |
+| KotlinLangForge | 2.17.0-k2.4.21-3.1+neoforge |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kotlinlangforge) |
 | LimaCore | 2.11.3 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/limacore) |
 | Lithostitched | 1.8.1 | [Wiki / docs](https://github.com/Apollounknowndev/lithostitched/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lithostitched) |
 | McJtyLib | 26.1.2-10.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mcjtylib) |
 | Melody | 1.0.16 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/melody) |
 | mezz_config | 0.6.10 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) |
 | Moonlight Lib | 26.1.2-4.2.0 | [Wiki / docs](https://github.com/MehVahdJukaar/Moonlight/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selene) |
+| Nyctography | 26.1.2.3 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nyctography) |
+| PigPen | 26.1.2.4 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pig-pen-cipher) |
 | Placebo | 10.0.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/placebo) |
 | PrickleMC | 26.1.2.6 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/prickle) |
 | Prism | 1.1.1 | [Wiki / docs](https://github.com/AHilyard/Prism/wiki/Prism-Documentation) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/prism-lib) |
 | Puzzles Lib | 26.1.16 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib) |
 | Resource Pack Overrides | 26.1.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/resource-pack-overrides) |
+| Resourceful Lib | 4.0.1 | [Wiki / docs](https://lib.wiki.teamresourceful.com) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/resourceful-lib) |
 | Rhino | 2101.2.8-build.91 | [Wiki / docs](https://kubejs.com/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rhino) |
+| Runelic | 26.1.2.3 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/runelic) |
 | ShatterLib | 0.7.0+26.1.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/shatterbyte-lib) |
 | Sophisticated Core | 1.5.24 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) |
 | SuperMartijn642's Config Library | 1.1.8 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib) |

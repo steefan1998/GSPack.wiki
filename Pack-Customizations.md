@@ -49,4 +49,4 @@ Structure mods are tuned through **Cristel Lib** (`config/cristellib/`), with a 
 
 ## Client defaults
 
-The pack ships default settings for **Jade** (the "what am I looking at" overlay), **Xaero's Minimap and World Map**, **JEI** and others. Change them in-game as you like. **Default Options** applies the pack's defaults only when an option file doesn't exist yet, so it doesn't overwrite your own settings.
+The pack ships default settings for **Jade** (the "what am I looking at" overlay), **JEI** and others. Change them in-game as you like. **Default Options** applies the pack's defaults only when an option file doesn't exist yet, so it doesn't overwrite your own settings.
