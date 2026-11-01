@@ -61,7 +61,7 @@ Large animated machines that you upgrade with addon blocks. From the Basic Gener
 The Part Builder and Tinker Station, the smeltery and foundry, casting, modifiers, plate armor, slime islands and alloys up to Manyullyn, Hepatizon and Queen's Slime. Ends with **Master Tinker** (a Vein Hammer). In GSPack, Tinkers is provided by *Continuum Construct*, a port for 26.1.
 
 ### LTX Industries
-*Sections: Getting Started · Ore Processing · Chemistry · Circuits & Fabrication · Gear & Defense* · [Mod page](https://modrinth.com/mod/ltx-industries)
+*Sections: Getting Started · Ore Processing · Chemistry · Circuits & Fabrication · Gear & Defense* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/ltx-industries)
 
 New metals and slatesteel, digital furnaces, a multi-step ore processing line (crushed, washed, chunks, crystals, solutions), the Chem Lab and acids, T1 to T5 circuits, the Fabricator, Epsilon tools, Wonderland armor and turrets. Ends with **LTX Engineer** (an Infinite Energy Cell Array).
 
@@ -82,21 +82,21 @@ A quest for every seed in the pack, grouped by tier and by mod. See [Quest Book]
 **Endgame:** the **Nether Star** and **Unobtainium** seed quests unlock the Verdant Core.
 
 ### Apotheosis · Endgame
-*Sections: Enchanting · Affix Loot · Gems · Spawners* · [Mod page](https://modrinth.com/mod/apotheosis)
+*Sections: Enchanting · Affix Loot · Gems · Spawners* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
 
 Apotheosis changes enchanting: bookshelves give **Eterna** (max level), **Quanta** (randomness and power) and **Arcana** (rarity and count). The chapter goes through every shelf up to the Draconic Endshelf and level 50 enchanting. Then affix loot (salvaging, reforging, augmenting), gems and sigils, adventure towers and bosses, and spawner runes up to the Pinnacle Spawner.
 
 **Endgame:** *Godforged* (Godforged Pearl) unlocks the Arcane Core.
 
 ### Thaumaturge · Endgame
-*Sections: Beginnings · Wands · Alchemy · Gear · Infusion · Foci · Golemancy · The Eldritch* · [Mod page](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Thaumaturge)
+*Sections: Beginnings · Wands · Alchemy · Gear · Infusion · Foci · Golemancy · The Eldritch* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/thaumaturge)
 
 Vis crystals, Salis Mundus and the Thaumonomicon; research, wands and the aura; the crucible, thaumium and essentia; the infusion altar, charms, foci and golems. The eldritch path leads through the Crimson Cult and Void Metal to the **Outer Lands**, its guardians and the Eldritch Warden.
 
 **Endgame:** *Primordial Pearl* unlocks the Arcane Core.
 
 ### Equivox · Endgame
-*Sections: Equivalent Exchange · Transmutation · Power & Fuel · Dark & Red Matter · Rings & Artifacts* · [Mod page](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Equivox)
+*Sections: Equivalent Exchange · Transmutation · Power & Fuel · Dark & Red Matter · Rings & Artifacts* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/equivox)
 
 Equivalent exchange: every item has an **EMC** value. Burn items into EMC at the Transmutation Table and create anything you've learned. Covers the Philosopher's Stone, condensers, collectors and relays, Klein Stars, **Dark Matter** and **Red Matter** gear, rings and Gem Armor.
 
@@ -107,9 +107,15 @@ Equivalent exchange: every item has an **EMC** value. Burn items into EMC at the
 ## Exploration & Dimensions
 
 ### Allthemodium · Endgame
-*Sections: Preparation · Allthemodium · The Other · Vibranium · The Beyond · Mythic Alloys* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/allthemodium)
+*Sections: Preparation · Allthemodium · The Other · Vibranium · Unobtainium · Mythic Alloys* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/allthemodium)
 
-Three rare metals, each needing the pickaxe of the one before: **Allthemodium** (netherite pickaxe), **Vibranium** (Allthemodium pickaxe) and **Unobtainium** (Vibranium pickaxe). Travel with the Teleport Pad to the Mining Dimension, The Other and The Beyond (see [Dimensions](Dimensions)). Defeat the **Piglich** and fuse the metals into alloys. GSPack adds a crafting-table alloy recipe: see [KubeJS Additions](KubeJS-Additions#allthemodium-alloys).
+Three rare metals, each needing the pickaxe of the one before:
+
+- **Allthemodium** (netherite pickaxe): the Deep Dark, the Mining Dimension and The Other
+- **Vibranium** (Allthemodium pickaxe): the Nether and The Other
+- **Unobtainium** (Vibranium pickaxe): the End Highlands, the outer islands of The End
+
+Travel with the Teleport Pad to the Mining Dimension and The Other. **The Beyond** is an optional quest: it's an empty void dimension for building, not a place to find ore. Defeat the **Piglich** and fuse the metals into alloys. GSPack adds a crafting-table alloy recipe: see [KubeJS Additions](KubeJS-Additions#allthemodium-alloys). Ore locations in detail: [Dimensions](Dimensions#where-the-allthemodium-metals-are).
 
 **Endgame:** *Unobtainium Ingot* and *The Piglich* unlock the Dimensional Core.
 

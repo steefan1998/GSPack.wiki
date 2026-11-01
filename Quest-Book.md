@@ -1,4 +1,4 @@
-GSPack's quest book (FTB Quests) has **1,236 quests** in **21 chapters**, all in English. It's your guide through the pack: every chapter explains a mod step by step, from the first item to its endgame.
+GSPack's quest book (FTB Quests) has **1,237 quests** in **21 chapters**, all in English. It's your guide through the pack: every chapter explains a mod step by step, from the first item to its endgame.
 
 ## How quests work
 
@@ -46,7 +46,7 @@ Finished quests give XP, items or a roll on a **reward table**. Click a reward t
 | Magic & Farming | Apotheosis | 51 | Enchanting stats, affix loot, gems, adventure, spawners |
 | Magic & Farming | Thaumaturge | 68 | Aspects, vis, essentia, infusion, golems and the eldritch |
 | Magic & Farming | Equivox | 50 | EMC, transmutation, Dark and Red Matter |
-| Exploration | Allthemodium | 38 | Allthemodium, Vibranium, Unobtainium and their three dimensions |
+| Exploration | Allthemodium | 39 | Allthemodium, Vibranium and Unobtainium, the Mining Dimension, The Other and The Beyond |
 | Exploration | Aquaculture 2 | 49 | Rods, tackle, bait and fish from every biome |
 | Exploration | The Aether II | 76 | Floating islands, metals, creatures, ruins and biomes |
 | Exploration | The Twilight Forest | 72 | The boss path from the Naga to the Snow Queen and beyond |

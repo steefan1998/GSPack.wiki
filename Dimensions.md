@@ -4,9 +4,9 @@ GSPack has many dimensions on top of the Overworld. This table shows how to reac
 |---|---|---|---|
 | The Nether | Vanilla | Obsidian portal (at least 4x5), lit with Flint and Steel | Getting Started |
 | The End | Vanilla | End portal in a stronghold, filled with Eyes of Ender | Getting Started |
-| **Mining Dimension** | Allthemodium | Use a **Teleport Pad** in the Overworld. Use it again to come back. | Allthemodium |
-| **The Other** | Allthemodium | Use a **Teleport Pad** in the Nether | Allthemodium |
-| **The Beyond** | Allthemodium | Use a **Teleport Pad** in the End | Allthemodium |
+| **Mining Dimension** | Allthemodium | **Sneak + right-click** a **Teleport Pad** in the Overworld. Use a pad there to come back. | Allthemodium |
+| **The Other** | Allthemodium | **Sneak + right-click** a **Teleport Pad** in the Nether | Allthemodium |
+| **The Beyond** | Allthemodium | **Sneak + right-click** a **Teleport Pad** in the End | Allthemodium (optional) |
 | **The Twilight Forest** | Twilight Forest | Dig a 2x2 pool of water, surround it with flowers (and grass), throw in a diamond. Lightning opens the portal. | The Twilight Forest |
 | **The Aether (Highlands)** | The Aether II | Build an Aether portal frame (see JEI for the frame and how to activate it) | The Aether II |
 | **Earth Orbit** | Stellaris | Launch a fuelled rocket from a launch pad while wearing a space suit | Stellaris |
@@ -18,10 +18,21 @@ The quests for each dimension explain the details. Mod wikis: [Mod List](Mod-Lis
 ## Tips per dimension
 
 ### Allthemodium dimensions
-- The **Mining Dimension** is made for mining: ores are much more common and nobody minds big holes. Set a waypoint at your teleport pad.
-- **The Other** has ancient forests, soul-sand valleys, deep caves, **Vibranium**, and the **Piglich** (in the Piglin Village). It's dangerous: bring food, healing and your best armor.
-- **The Beyond** is End-like and has **Unobtainium**.
-- Each metal needs the pickaxe of the previous one: netherite → Allthemodium → Vibranium → Unobtainium.
+- The **Mining Dimension** is made for mining: ores are much more common and nobody minds big holes. It also has **Allthemodium** ore (Y 65–247). Set a waypoint at your teleport pad.
+- **The Other** has ancient forests, soul-sand valleys, deep caves, **Allthemodium**, **Vibranium**, and the **Piglich** (in the Piglin Village). It's dangerous: bring food, healing and your best armor.
+- **The Beyond** is an empty **void** dimension: no terrain, no ores and no mobs. Use it as a blank canvas for a sky base or a big build, and bring your own blocks.
+- Look at a Teleport Pad with Jade to see where it leads.
+
+### Where the Allthemodium metals are
+Each metal needs the pickaxe of the previous one: netherite → Allthemodium → Vibranium → Unobtainium.
+
+| Metal | Where it generates |
+|---|---|
+| **Allthemodium** | The Overworld's **Deep Dark** biome (below Y 10, on cave ceilings), the **Mining Dimension** (Y 65–247) and **The Other** |
+| **Vibranium** | **The Nether** (on cave ceilings, Y 64–127) and **The Other** (in ancient stone) |
+| **Unobtainium** | **The End**, only in the **End Highlands** biome: the big outer islands, reached through an End Gateway after the dragon fight. It sits in end stone near the island surface. |
+
+Nullscape changes how the outer End looks, but the End Highlands are still there.
 
 ### The Twilight Forest
 Bosses must be defeated in order: Naga, Lich, Minoshroom, Hydra, Knight Phantoms, Ur-Ghast, Alpha Yeti, Snow Queen, then the Highlands and the Final Castle. Areas you haven't unlocked yet are protected by curses, darkness and barriers. Fire resistance helps against the Hydra.

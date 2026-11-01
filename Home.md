@@ -1,6 +1,6 @@
 # GSPack Wiki
 
-**GSPack** is a Minecraft **26.1.2 NeoForge** modpack built around tech, magic and exploration. It has **240 mods**, a quest book with **1,236 quests** in 21 chapters, and a custom endgame: craft the **Trophy of Infinity** by mastering every part of the pack.
+**GSPack** is a Minecraft **26.1.2 NeoForge** modpack built around tech, magic and exploration. It has **240 mods**, a quest book with **1,237 quests** in 21 chapters, and a custom endgame: craft the **Trophy of Infinity** by mastering every part of the pack.
 
 This wiki covers what GSPack itself adds and changes. For how a mod works on its own, see that mod's wiki: every mod is linked from the [Mod List](Mod-List).
 
