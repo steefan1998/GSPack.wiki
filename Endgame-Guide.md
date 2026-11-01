@@ -1,5 +1,3 @@
-# Endgame Guide
-
 The final goal of GSPack is the **Trophy of Infinity**. To get it, you master every pillar of the pack: technology, magic, farming, exploration and space.
 
 The path:

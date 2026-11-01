@@ -1,5 +1,3 @@
-# Quest Book
-
 GSPack's quest book (FTB Quests) has **1,236 quests** in **21 chapters**, all in English. It's your guide through the pack: every chapter explains a mod step by step, from the first item to its endgame.
 
 ## How quests work

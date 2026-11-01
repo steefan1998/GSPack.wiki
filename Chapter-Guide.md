@@ -1,5 +1,3 @@
-# Chapter Guide
-
 An overview of every quest book chapter: what it teaches, its sections, the big milestones, and how it connects to the [endgame](Endgame-Guide). The quest book itself explains each step. For deeper mod mechanics, follow the **Mod wiki** link of each chapter.
 
 Chapters marked with **Endgame** have quests that unlock one of the five endgame cores.

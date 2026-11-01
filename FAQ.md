@@ -1,5 +1,3 @@
-# FAQ & Troubleshooting
-
 ## Playing
 
 **Where do I start?**

@@ -1,5 +1,3 @@
-# Server Setup: AMP Panel
-
 This page explains how to run GSPack on **[AMP](https://cubecoders.com/AMP)** (Application Management Panel by CubeCoders), on your own machine or with a host that uses AMP.
 
 The idea: **AMP installs NeoForge and manages Java and memory. You upload the GSPack files** (mods, configs and scripts) that [GSPackServerInstaller](https://github.com/steefan1998/GSPackServerInstaller) builds for you.

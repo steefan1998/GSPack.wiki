@@ -1,5 +1,3 @@
-# Pack Development
-
 How the [GSPack-config](https://github.com/steefan1998/GSPack-config) repository works. This page is for pack makers and contributors. Players don't need it.
 
 The repository holds everything except the mod jars: configs, the quest book, KubeJS scripts and assets, and the tools that generate them. The pack itself is published on [CurseForge](https://www.curseforge.com/members/steef_an/projects).

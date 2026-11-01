@@ -1,5 +1,3 @@
-# KubeJS Additions
-
 GSPack uses **[KubeJS](https://kubejs.com/)** to add its own items and recipes. This page lists everything the pack's scripts add or change, so you know what's custom to GSPack and what comes from the mods themselves.
 
 | Script | Type | What it does |

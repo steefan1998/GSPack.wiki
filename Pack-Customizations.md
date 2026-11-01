@@ -1,5 +1,3 @@
-# Pack Customizations
-
 Besides the [quest book](Quest-Book) and the [KubeJS additions](KubeJS-Additions), GSPack configures several mods. This page lists the parts you'll notice while playing.
 
 ## Main menu

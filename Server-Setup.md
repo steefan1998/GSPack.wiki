@@ -1,5 +1,3 @@
-# Server Setup
-
 The easiest way to run a GSPack server is **[GSPackServerInstaller](https://github.com/steefan1998/GSPackServerInstaller)**. It builds a ready-to-run server on Windows, Linux or macOS. No CurseForge API key is needed.
 
 > Using a hosting panel? See **[Server Setup: AMP Panel](Server-Setup-AMP)** for CubeCoders AMP. Other panels (Pterodactyl, etc.) work the same way with the `-FilesOnly` option below.

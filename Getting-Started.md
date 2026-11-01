@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installing the pack
 
 GSPack is published on [CurseForge](https://www.curseforge.com/members/steef_an/projects).

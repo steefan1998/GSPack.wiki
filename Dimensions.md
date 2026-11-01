@@ -1,5 +1,3 @@
-# Dimensions
-
 GSPack has many dimensions on top of the Overworld. This table shows how to reach each one and where it fits in the quest book.
 
 | Dimension | Mod | How to get there | Quest chapter |

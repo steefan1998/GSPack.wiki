@@ -1,5 +1,3 @@
-# Mod List
-
 GSPack 0.1 has **240 mods**. This wiki only covers what GSPack adds or changes. For how a mod itself works, follow its link below to the mod's own wiki or project page.
 
 - **Wiki / docs**: the mod's official wiki or documentation, where there is one.
