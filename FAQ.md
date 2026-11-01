@@ -64,4 +64,4 @@ FTB Backups makes backups automatically every 2 hours. They're in the `ftbackups
 
 ## Reporting bugs
 
-If something in GSPack itself is broken (a quest, a recipe or a config), open an issue on [steefan1998/GSPack-config](https://github.com/steefan1998/GSPack-config/issues). Include the pack version and, for crashes, the crash report or `logs/latest.log`.
+If something in GSPack itself is broken (a quest, a recipe or a config), open an issue on [steefan1998/GSPack](https://github.com/steefan1998/GSPack/issues). Include the pack version and, for crashes, the crash report or `logs/latest.log`.

@@ -49,7 +49,6 @@ Most big mods have their own guide in the game. These are usually more up to dat
 | Applied Energistics 2 | Hold **G** while hovering over any AE2 item |
 | Mystical Agriculture | *Guide Book* item |
 | Thaumaturge | *Thaumonomicon* (scan things with the Thaumometer to unlock research) |
-| Equivox | *Manual* item |
 | Tinkers' Construct | *Materials and You* and the other Tinkers books |
 | LTX Industries | *Guide Tablet* item |
 | Oritech | Oritech's in-game book and the JEI info tabs |

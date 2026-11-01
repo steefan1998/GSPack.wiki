@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/steefan1998/GSPack-config/main/config/fancymenu/assets/gspack/logo.png" alt="GSPack: Tech, Magic, Exploration" width="600">
+  <img src="https://raw.githubusercontent.com/steefan1998/GSPack/main/config/fancymenu/assets/gspack/logo.png" alt="GSPack: Tech, Magic, Exploration" width="600">
 </p>
 
 **GSPack** is a Minecraft **26.1.2 NeoForge** modpack built around tech, magic and exploration. It has **240 mods**, a quest book with **1,237 quests** in 21 chapters, and a custom endgame: craft the **Trophy of Infinity** by mastering every part of the pack.
@@ -34,6 +34,6 @@ This wiki covers what GSPack itself adds and changes. For how a mod works on its
 ## Links
 
 - **Download the pack:** [CurseForge](https://www.curseforge.com/members/steef_an/projects)
-- **Pack configuration:** [steefan1998/GSPack-config](https://github.com/steefan1998/GSPack-config)
+- **Pack configuration:** [steefan1998/GSPack](https://github.com/steefan1998/GSPack)
 - **Server installer:** [steefan1998/GSPackServerInstaller](https://github.com/steefan1998/GSPackServerInstaller)
-- **Mod changes per version:** [MOD-CHANGELOG.md](https://github.com/steefan1998/GSPack-config/blob/main/MOD-CHANGELOG.md)
+- **Mod changes per version:** [MOD-CHANGELOG.md](https://github.com/steefan1998/GSPack/blob/main/MOD-CHANGELOG.md)

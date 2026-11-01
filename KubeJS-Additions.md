@@ -2,10 +2,10 @@ GSPack uses **[KubeJS](https://kubejs.com/)** to add its own items and recipes. 
 
 | Script | Type | What it does |
 |---|---|---|
-| [`startup_scripts/gspack_endgame_items.js`](https://github.com/steefan1998/GSPack-config/blob/main/kubejs/startup_scripts/gspack_endgame_items.js) | Startup | Registers the 7 endgame items |
-| [`server_scripts/gspack_endgame_recipes.js`](https://github.com/steefan1998/GSPack-config/blob/main/kubejs/server_scripts/gspack_endgame_recipes.js) | Server | Recipes for the cores, the singularity, 17 creative items and the trophy |
-| [`server_scripts/gspack_allthemodium_alloys.js`](https://github.com/steefan1998/GSPack-config/blob/main/kubejs/server_scripts/gspack_allthemodium_alloys.js) | Server | Crafting-table recipes for the Allthemodium alloys |
-| [`client_scripts/gspack_endgame_tooltips.js`](https://github.com/steefan1998/GSPack-config/blob/main/kubejs/client_scripts/gspack_endgame_tooltips.js) | Client | Tooltips for the endgame items |
+| [`startup_scripts/gspack_endgame_items.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/startup_scripts/gspack_endgame_items.js) | Startup | Registers the 7 endgame items |
+| [`server_scripts/gspack_endgame_recipes.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_endgame_recipes.js) | Server | Recipes for the cores, the singularity, 17 creative items and the trophy |
+| [`server_scripts/gspack_allthemodium_alloys.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_allthemodium_alloys.js) | Server | Crafting-table recipes for the Allthemodium alloys |
+| [`client_scripts/gspack_endgame_tooltips.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/client_scripts/gspack_endgame_tooltips.js) | Client | Tooltips for the endgame items |
 
 The textures are in `kubejs/assets/gspack/textures/item/`. The quest book images are in `kubejs/assets/gspack/textures/quests/`.
 

@@ -6,7 +6,7 @@ GSPack 0.1 has **240 mods**. This wiki only covers what GSPack adds or changes. 
 
 Several mods are ports to Minecraft 26.1 by other authors (for example the *Version Locked* Mekanism builds and *Continuum Construct*, the Tinkers' Construct port). The original mod's documentation still applies to them, with small differences.
 
-This page is generated from `modlists/0.1.json`. The exact jar file names are in [MODS.md](https://github.com/steefan1998/GSPack-config/blob/main/MODS.md).
+This page is generated from `modlists/0.1.json`. The exact jar file names are in [MODS.md](https://github.com/steefan1998/GSPack/blob/main/MODS.md).
 
 ## Technology (39)
 
