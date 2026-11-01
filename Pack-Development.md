@@ -1,0 +1,101 @@
+# Pack Development
+
+How the [GSPack-config](https://github.com/steefan1998/GSPack-config) repository works. This page is for pack makers and contributors. Players don't need it.
+
+The repository holds everything except the mod jars: configs, the quest book, KubeJS scripts and assets, and the tools that generate them. The pack itself is published on [CurseForge](https://www.curseforge.com/members/steef_an/projects).
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `config/` | All mod configs, including the generated quest book (`config/ftbquests/quests`) |
+| `kubejs/` | KubeJS scripts and assets, including the quest book textures (`kubejs/assets/gspack`) |
+| `tools/` | Scripts that generate the quest book, textures and menu, and sync with a local instance |
+| `tools/content/` | The quest book source: one script per chapter |
+| `modlists/` | A snapshot of all mods per pack version (`<version>.json`) |
+| `MODS.md` | Generated list of every mod and version |
+| `MOD-CHANGELOG.md` | Mod changes per pack version |
+
+## Tools
+
+All tools are PowerShell scripts. Run them from the repository root:
+
+| Script | What it does |
+|---|---|
+| `tools/build-quests.ps1` | Builds the quest book from `tools/content/` |
+| `tools/sync-from-instance.ps1` | Copies `config/` and `kubejs/` from your instance into the repo and refreshes `MODS.md` |
+| `tools/track-mods.ps1` | Saves a mod snapshot for a version and updates `MOD-CHANGELOG.md` |
+| `tools/make-item-textures.ps1` | Generates the endgame item textures |
+| `tools/make-menu-textures.ps1` | Generates the main menu textures |
+| `tools/make-menu-layout.ps1` | Generates the FancyMenu title screen layout |
+
+## Editing quests
+
+The quest files are **generated**. Don't edit `config/ftbquests/quests` by hand, and don't save quest edits made in-game: they're overwritten on the next build. Edit the chapter scripts in `tools/content/` instead, then rebuild:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\build-quests.ps1
+```
+
+This writes `config/ftbquests/quests` (FTB Quests 26.1 JSON5 format) and the chapter banners and labels in `kubejs/assets/gspack/textures/quests`.
+
+To check that every item, entity, structure, biome and dimension ID in the quests exists, pass a list of IDs dumped from the mod jars (one `namespace:id` per line):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\build-quests.ps1 -ItemList ids.txt
+```
+
+### Content files
+
+| File | Contents |
+|---|---|
+| `00_tables.ps1` | Chapter groups and reward tables |
+| `01_welcome.ps1` … `18_ltx.ps1` | One file per chapter |
+| `99_decor.ps1` | Chapter colours and section labels for the banners |
+
+### Quest syntax
+
+```powershell
+Chapter '<key>' '<title>' '<icon item>' '<group>' '<subtitle>'
+
+Q '<key>' '<title>' '<tasks>' '<dependencies>' '<rewards>' -desc '<text>' [-sub '<subtitle>'] [-opt] [-icon '<item>'] [-size 1.5] [-shape 'hexagon']
+```
+
+- **Tasks** (separated by `;`): `ns:item*N`, `check`, `dim:<id>`, `biome:<id>`, `kill:<entity>*N`, `struct:<id or #tag>`, `adv:<advancement>`, `levels:N`, `look:<block>`
+- **Dependencies** (separated by `,`): a quest key in the same chapter, or `chapter/key` for a quest in another chapter
+- **Rewards** (separated by `;`): `xp:N`, `lvl:N`, `table:<name>` (random roll), `choice:<name>` (player picks), `ns:item*count`
+- **Description:** `|` starts a new line, `{@pagebreak}` starts a new page, and `&` colour codes work (`&6` gold, `&e` yellow, `&r` reset, …)
+- **Reward tables:** `Table '<key>' '<title>' @('spec@weight', ...)`
+
+Example:
+
+```powershell
+Q 'iron' 'Iron Age' 'minecraft:iron_ingot*16' 'furnace' 'xp:50;table:common' -desc (
+    "Iron is the backbone of almost every mod in the pack.||" +
+    "Tip: The worldgen mods add huge caves.")
+```
+
+Quest IDs are derived from the chapter and quest keys, so **rebuilding keeps player progress** as long as you don't rename keys. The layout is automatic: the column is the dependency depth, and the row is the nearest free slot to the average row of the parents.
+
+## Syncing with an instance
+
+```powershell
+# Copy config/ and kubejs/ from your instance into this repo and refresh MODS.md
+powershell -ExecutionPolicy Bypass -File tools\sync-from-instance.ps1 -Instance "D:\MinecraftModpacks\Instances\GSPack"
+```
+
+To install the repo's files into an instance, copy `config/` and `kubejs/` into the instance folder. Then run `/ftbquests reload` in-game and press F3 + T to reload textures.
+
+## Releasing a new version
+
+1. Update the mods in your instance and sync: `tools\sync-from-instance.ps1`.
+2. Track the mod changes:
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File tools\track-mods.ps1 -Version 0.2
+   ```
+   This saves `modlists/0.2.json` and adds what was added, removed and updated to `MOD-CHANGELOG.md`.
+3. Rebuild the quest book if you changed `tools/content/`.
+4. Export the pack and upload it to CurseForge.
+5. Update the [Mod List](Mod-List) page of this wiki from the new `modlists/<version>.json`.
+
+Server owners then rebuild their server with [GSPackServerInstaller](Server-Setup), which picks up the new version from CurseForge.

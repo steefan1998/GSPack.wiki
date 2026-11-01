@@ -1,0 +1,1 @@
+GSPack · Minecraft 26.1.2 NeoForge · [CurseForge](https://www.curseforge.com/members/steef_an/projects) · [Config repo](https://github.com/steefan1998/GSPack-config) · [Server installer](https://github.com/steefan1998/GSPackServerInstaller)

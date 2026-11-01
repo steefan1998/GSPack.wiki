@@ -1,0 +1,54 @@
+# Pack Customizations
+
+Besides the [quest book](Quest-Book) and the [KubeJS additions](KubeJS-Additions), GSPack configures several mods. This page lists the parts you'll notice while playing.
+
+## Main menu
+
+GSPack replaces the title screen with **FancyMenu**:
+
+- A pixel-art dusk background with floating islands
+- The GSPack logo
+- Gold-trimmed buttons in a centred column
+- **GitHub** and **CurseForge** buttons that open the pack's pages
+- The Realms button is hidden
+
+Files: `config/fancymenu/customization/gspack_title_screen.txt` (layout) and `config/fancymenu/assets/gspack/` (textures). FancyMenu is client-only, so servers don't need it.
+
+## Endgame: craftable creative items
+
+Creative items from Mekanism, AE2, Oritech, Powah, Mystical Agradditions, Sophisticated Storage and Backpacks, Storage Drawers, Functional Storage and Pipez are **craftable** in GSPack, using a Creative Singularity. Their original recipes are removed. See the [Endgame Guide](Endgame-Guide).
+
+## Allthemodium alloys in a crafting table
+
+2 + 2 ingots (or dusts) of two Allthemodium metals make 2 alloy ingots (or dusts). See [KubeJS Additions](KubeJS-Additions#allthemodium-alloys).
+
+## Content defined in configs
+
+Some mods define their content in config files. These are the ones available in GSPack.
+
+### Extended Crafting singularities
+19 singularities (`config/extendedcrafting/singularities/`): Aluminum, Bronze, Coal, Copper, Diamond, Electrum, Emerald, Glowstone, Gold, Invar, Iron, Lapis Lazuli, Lead, Nickel, Platinum, Redstone, Silver, Steel, Tin.
+
+### Iron Jetpacks
+14 jetpacks (`config/ironjetpacks/jetpacks/`): Wood, Stone, Copper, Iron, Bronze, Silver, Steel, Gold, Electrum, Invar, Platinum, Emerald, Diamond, plus a Creative jetpack.
+
+### Generator Galore
+15 generators (`config/generatorgalore/generator/`): Copper, Iron, Gold, Diamond, Emerald, Netherite, Obsidian, Netherstar, Culinary (food), Magmatic (lava), Ender, Enchantment, Potion, Honey and Halitosis.
+
+Check JEI for each one's recipe, tier and fuel.
+
+## Mystical Agriculture crops
+
+Crops for mods that aren't in the pack are disabled, so only seeds you can actually grow appear in JEI and in the [Seed Codex](Quest-Book#the-seed-codex). The **ATM x Mystical Ag Support** mod adds Allthemodium, Vibranium and Unobtainium seeds.
+
+## Structures
+
+Structure mods are tuned through **Cristel Lib** (`config/cristellib/`), with a folder per structure mod (AE2 meteorites, Aether II, Allthemodium, Apotheosis, the YUNG's mods, Dungeon Crawl, When Dungeons Arise, Explorify, Nullscape, Stellaris, Tinkers' Construct, Terralith, Thaumaturge and Twilight Forest). Each folder has a `structure_placement_config.json5` (spacing, separation and frequency) and a `structure_toggle_config.json5` (turn single structures on or off). Server owners can change them. A changed setting only applies to newly generated chunks.
+
+## Attributes
+
+**AttributeFix** (`config/attributefix/`) raises the vanilla attribute limits (like max health and armor) so gear from Apotheosis, Artifacts, Tinkers', the Aether II, Twilight Forest and others can go beyond vanilla values.
+
+## Client defaults
+
+The pack ships default settings for **Jade** (the "what am I looking at" overlay), **Xaero's Minimap and World Map**, **JEI** and others. Change them in-game as you like. **Default Options** applies the pack's defaults only when an option file doesn't exist yet, so it doesn't overwrite your own settings.
