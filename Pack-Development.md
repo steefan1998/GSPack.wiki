@@ -22,7 +22,7 @@ All tools are PowerShell scripts. Run them from the repository root:
 | Script | What it does |
 |---|---|
 | `tools/build-quests.ps1` | Builds the quest book from `tools/content/` |
-| `tools/sync-to-instance.ps1` | Installs the quest book and KubeJS from the repo into an instance (`-WhatIf` to preview) |
+| `tools/sync-to-instance.ps1` | Installs the quest book and KubeJS and the Mystical Customization crops from the repo into an instance (`-WhatIf` to preview) |
 | `tools/sync-from-instance.ps1` | Copies `config/` and `kubejs/` from your instance into the repo and refreshes `MODS.md` |
 | `tools/track-mods.ps1` | Saves a mod snapshot for a version and updates `MOD-CHANGELOG.md` |
 | `tools/make-item-textures.ps1` | Generates the endgame item textures |
@@ -56,12 +56,12 @@ powershell -ExecutionPolicy Bypass -File tools\build-quests.ps1 -ItemList ids.tx
 ### Quest syntax
 
 ```powershell
-Chapter '<key>' '<title>' '<icon item>' '<group>' '<subtitle>'
+Chapter '<key>' '<title>' '<icon item>' '<group>' '<subtitle>' [-hidelines] [-showlines]
 
-Q '<key>' '<title>' '<tasks>' '<dependencies>' '<rewards>' -desc '<text>' [-sub '<subtitle>'] [-opt] [-icon '<item>'] [-size 1.5] [-shape 'hexagon']
+Q '<key>' '<title>' '<tasks>' '<dependencies>' '<rewards>' -desc '<text>' [-sub '<subtitle>'] [-opt] [-icon '<item>'] [-size 1.5] [-shape 'hexagon'] [-pos 'x,y']
 ```
 
-- **Tasks** (separated by `;`): `ns:item*N`, `check`, `dim:<id>`, `biome:<id>`, `kill:<entity>*N`, `struct:<id or #tag>`, `adv:<advancement>`, `levels:N`, `look:<block>`
+- **Tasks** (separated by `;`): `ns:item*N`, `check`, `dim:<id>`, `biome:<id>`, `kill:<entity>*N`, `struct:<id or #tag>`, `adv:<advancement>`, `levels:N`, `look:<block>`, `stage:<name>[@<icon>][|<title>]` (a KubeJS player stage, FTB Quests type `gamestage`)
 - **Dependencies** (separated by `,`): a quest key in the same chapter, or `chapter/key` for a quest in another chapter
 - **Rewards** (separated by `;`): `xp:N`, `lvl:N`, `table:<name>` (random roll), `choice:<name>` (player picks), `ns:item*count`
 - **Description:** `|` starts a new line, `{@pagebreak}` starts a new page, and `&` colour codes work (`&6` gold, `&e` yellow, `&r` reset, …)
@@ -75,7 +75,7 @@ Q 'iron' 'Iron Age' 'minecraft:iron_ingot*16' 'furnace' 'xp:50;table:common' -de
     "Tip: The worldgen mods add huge caves.")
 ```
 
-Quest IDs are derived from the chapter and quest keys, so **rebuilding keeps player progress** as long as you don't rename keys. The layout is automatic: the column is the dependency depth, and the row is the nearest free slot to the average row of the parents.
+Quest IDs are derived from the chapter and quest keys, so **rebuilding keeps player progress** as long as you don't rename keys. The layout is automatic: the column is the dependency depth, and the row is the nearest free slot to the average row of the parents. If every quest of a chapter has `-pos`, the chapter keeps those positions instead (used for the GSPack Progression and Trophy Checklist chapters). Dependency lines are hidden in every chapter, because the automatic layout makes them cross; `-showlines` turns them on for a hand-placed chapter.
 
 **Tip:** a build rewrites *every* chapter. Chapters that were saved by the game (after `sync-from-instance`) can hold settings the build script doesn't write, such as `hide_tooltip` on reward tables. After a build, keep only the chapters you changed and restore the rest with `git checkout -- <file>`.
 

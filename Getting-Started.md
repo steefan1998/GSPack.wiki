@@ -4,7 +4,7 @@ GSPack is published on [CurseForge](https://www.curseforge.com/members/steef_an/
 
 1. Install the [CurseForge app](https://www.curseforge.com/download/app) (or another launcher that can import CurseForge packs, such as Prism Launcher).
 2. Search for **GSPack** and click **Install**. The launcher installs Minecraft 26.1.2, NeoForge and all mods for you.
-3. **Give the game enough memory.** With 275 mods, set at least **8 GB** of RAM in the launcher (in the CurseForge app: the Minecraft settings, under *Java Settings > Allocated Memory*). More helps if you use shaders.
+3. **Give the game enough memory.** With 274 mods, set at least **8 GB** of RAM in the launcher (in the CurseForge app: the Minecraft settings, under *Java Settings > Allocated Memory*). More helps if you use shaders.
 4. Launch. The first start takes a while.
 
 You'll see a custom GSPack title screen (see [Pack Customizations](Pack-Customizations#main-menu)).

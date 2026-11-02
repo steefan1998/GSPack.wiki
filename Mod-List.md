@@ -1,4 +1,4 @@
-GSPack 0.3 has **275 mods**. This wiki only covers what GSPack adds or changes. For how a mod itself works, follow its link below to the mod's own wiki or CurseForge page.
+GSPack 0.4 has **274 mods**. This wiki only covers what GSPack adds or changes. For how a mod itself works, follow its link below to the mod's own wiki or CurseForge page.
 
 - **Wiki / docs**: the mod's official wiki or documentation, where there is one.
 - **CurseForge**: the CurseForge project of the exact mod that's in the pack.
@@ -6,7 +6,7 @@ GSPack 0.3 has **275 mods**. This wiki only covers what GSPack adds or changes. 
 
 Several mods are ports to Minecraft 26.1 by other authors (for example the *Version Locked* Mekanism builds and *Continuum Construct*, the Tinkers' Construct port). The original mod's documentation still applies to them, with small differences.
 
-This page is generated from `modlists/0.3.json`. The exact jar file names are in [MODS.md](https://github.com/steefan1998/GSPack-config/blob/main/MODS.md).
+This page is generated from `modlists/0.4.json`. The exact jar file names are in [MODS.md](https://github.com/steefan1998/GSPack/blob/main/MODS.md).
 
 ## Technology (51)
 
@@ -77,20 +77,19 @@ This page is generated from `modlists/0.3.json`. The exact jar file names are in
 | Equivox | 1.4.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/equivox) |
 | EvilCraft | 1.2.109 | [Wiki / docs](https://github.com/CyclopsMC/EvilCraft/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/evilcraft) |
 | Gateways To Eternity | 6.0.2 | [Wiki / docs](https://gist.github.com/Shadows-of-Fire/a45a2742b7a0842c50738d3df3ce8148) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gateways-to-eternity) |
-| Occultism | 1.259.0 | [Wiki / docs](https://minecraftoccultism.fandom.com/wiki/Minecraft-occultism) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism) |
+| Occultism | 1.260.4 | [Wiki / docs](https://minecraftoccultism.fandom.com/wiki/Minecraft-occultism) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism) |
 | Potentials | 0.11.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/potentials) |
 | PotionsMaster | 2.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/potionsmaster) |
 | Reliquary Reincarnations | 2.0.94 | [Wiki / docs](https://github.com/P3pp3rF1y/Reliquary/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reliquary-reincarnations) |
 | Roots Classic | 26.1.2-1.6.7 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/roots-classic) |
 | Thaumaturge | 1.0.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/thaumaturge) |
 
-## Farming & Food (10)
+## Farming & Food (9)
 
 | Mod | Version | Docs | Project page |
 |---|---|---|---|
 | AppleSkin | 3.0.9+mc26.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/appleskin) |
 | Aquaculture 2 | 2.9.3 | [Wiki / docs](https://github.com/TeamMetallurgy/Aquaculture/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aquaculture) |
-| ATM X Mystical Ag Support | 1.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/atm-x-mystical-ag-support) |
 | Cooking for Blockheads | 26.1.2.6 | [Wiki / docs](https://mods.twelveiterations.com/minecraft/cooking-for-blockheads) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads) |
 | Farming for Blockheads | 26.1.2.6 | [Wiki / docs](https://mods.twelveiterations.com/minecraft/farming-for-blockheads) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farming-for-blockheads) |
 | Mystical Agradditions | 9.0.4 | [Wiki / docs](https://blakesmods.com/wiki/mysticalagradditions) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mystical-agradditions) |

@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/steefan1998/GSPack/main/config/fancymenu/assets/gspack/logo.png" alt="GSPack: Tech, Magic, Exploration" width="600">
 </p>
 
-**GSPack** is a Minecraft **26.1.2 NeoForge** modpack built around tech, magic and exploration. It has **275 mods**, a quest book with **1,337 quests** in 26 chapters, and a custom endgame: craft the **Trophy of Infinity** by mastering every part of the pack.
+**GSPack** is a Minecraft **26.1.2 NeoForge** modpack built around tech, magic and exploration. It has **274 mods**, a quest book with **1,484 quests** in 29 chapters, and a custom endgame: craft the **Trophy of Infinity** by mastering every part of the pack.
 
 This wiki covers what GSPack itself adds and changes. For how a mod works on its own, see that mod's wiki: every mod is linked from the [Mod List](Mod-List).
 
@@ -11,7 +11,7 @@ This wiki covers what GSPack itself adds and changes. For how a mod works on its
 | Page | What it covers |
 |---|---|
 | [Getting Started](Getting-Started) | Installing the pack, your first hour, keybinds and in-game guides |
-| [Quest Book](Quest-Book) | How quests and rewards work, plus all 26 chapters at a glance |
+| [Quest Book](Quest-Book) | How quests and rewards work, plus all 29 chapters at a glance |
 | [Chapter Guide](Chapter-Guide) | What each chapter teaches, its milestones, and which chapters feed the endgame |
 | [Dimensions](Dimensions) | Every dimension in the pack and how to get there |
 | [Endgame Guide](Endgame-Guide) | The five cores, the Creative Singularity, creative items and the Trophy of Infinity |
@@ -19,13 +19,13 @@ This wiki covers what GSPack itself adds and changes. For how a mod works on its
 | [Server Setup](Server-Setup) | Running a GSPack server on Windows, Linux or macOS |
 | [Server Setup: AMP Panel](Server-Setup-AMP) | Running GSPack on a CubeCoders AMP panel |
 | [Pack Customizations](Pack-Customizations) | Main menu, custom singularities, jetpacks, generators and other tweaks |
-| [Mod List](Mod-List) | All 275 mods by category, with links to their own wikis |
+| [Mod List](Mod-List) | All 274 mods by category, with links to their own wikis |
 | [FAQ & Troubleshooting](FAQ) | Common questions and fixes |
 | [Pack Development](Pack-Development) | The config repository, quest build scripts and release tools (for pack makers) |
 
 ## What's in the pack
 
-- **Technology:** Mekanism (with Mekanism Extras and MoreMachine), Applied Energistics 2 (with Advanced AE, ExtendedAE and Applied Flux), Oritech, Railcraft Reborn, Tinkers' Construct, LTX Industries, Ender IO, Powah, RFTools
+- **Technology:** Mekanism (with Mekanism Extras and MoreMachine), Applied Energistics 2 (with Advanced AE, ExtendedAE and Applied Flux), Oritech, Railcraft Reborn, Tinkers' Construct, LTX Industries, Ender IO, Powah, RFTools, Just Dire Things
 - **Magic & Farming:** Mystical Agriculture, Apotheosis, Thaumaturge, Equivox, Roots Classic, EvilCraft, Occultism, Reliquary
 - **Exploration & Dimensions:** Allthemodium, The Twilight Forest, The Aether II, Stellaris (rockets and the Moon), Aquaculture 2, Living Things, Variants & Ventures, Terralith, YUNG's structures, When Dungeons Arise
 - **Storage & Building:** Sophisticated Storage and Backpacks, Storage Drawers, Functional Storage, Macaw's mods, FramedBlocks

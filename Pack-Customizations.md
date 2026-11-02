@@ -47,7 +47,7 @@ Check JEI for each one's recipe, tier and fuel.
 
 ## Mystical Agriculture crops
 
-Crops for mods that aren't in the pack are disabled, so only seeds you can actually grow appear in JEI and in the [Seed Codex](Quest-Book#the-seed-codex). The **ATM x Mystical Ag Support** mod adds Allthemodium, Vibranium and Unobtainium seeds.
+Crops for mods that aren't in the pack are disabled, so only seeds you can actually grow appear in JEI and in the [Seed Codex](Quest-Book#the-seed-codex). GSPack adds 19 crops of its own with **Mystical Customization** (`config/mysticalcustomization/crops`): Allthemodium, Vibranium and Unobtainium (each with its own Crux block), and 16 seeds for the ores of other mods. See [KubeJS Additions](KubeJS-Additions#extra-mystical-agriculture-crops).
 
 ## Structures
 

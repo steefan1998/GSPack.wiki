@@ -1,4 +1,4 @@
-GSPack's quest book (FTB Quests) has **1,337 quests** in **26 chapters**, all in English. It's your guide through the pack: every chapter explains a mod step by step, from the first item to its endgame.
+GSPack's quest book (FTB Quests) has **1,484 quests** in **29 chapters**, all in English. It's your guide through the pack: every chapter explains a mod step by step, from the first item to its endgame.
 
 ## How quests work
 
@@ -36,6 +36,7 @@ Finished quests give XP, items or a roll on a **reward table**. Click a reward t
 |---|---|---|---|
 | Start | Welcome to GSPack | 9 | How the quest book, rewards and the pack work |
 | Start | Getting Started | 52 | Vanilla progression: first tools, the Nether, the End, the Wither |
+| Start | GSPack Progression | 27 | A map of the whole pack: three roads (Technology, Magic, Exploration) that meet at Extended Crafting and lead to the trophy. This chapter shows its dependency lines. |
 | Technology | Mekanism | 79 | Ore processing up to 5x, power, logistics, reactors, the MekaSuit, Mekanism Extras tiers |
 | Technology | Applied Energistics 2 | 77 | Digital storage, channels, autocrafting, P2P, Advanced AE and the AE2 add-ons |
 | Technology | Oritech | 65 | Animated machines, addons, lasers, augments, particle physics |
@@ -43,15 +44,16 @@ Finished quests give XP, items or a roll on a **reward table**. Click a reward t
 | Technology | LTX Industries | 51 | Chemistry, ore processing, fabrication, turrets, Epsilon gear |
 | Technology | Railcraft Reborn | 19 | Steel, tracks, steam boilers, locomotives and signals |
 | Technology | Utilities | 12 | Time in a Bottle, Pylons, Dark Utilities, Energy Meter, Potions Master |
+| Technology | Just Dire Things | 56 | Goo, Ferricore, Blazegold, Celestigem and Eclipse Alloy, fluids and time crystals, machines, abilities and wands |
 | Magic & Farming | Mystical Agriculture | 45 | Essence tiers, the Infusion Altar, gear and Awakening |
-| Magic & Farming | Seed Codex | 137 | A quest for every seed you can grow in GSPack |
+| Magic & Farming | Seed Codex | 153 | A quest for every seed you can grow in GSPack |
 | Magic & Farming | Apotheosis | 51 | Enchanting stats, affix loot, gems, adventure, spawners |
 | Magic & Farming | Thaumaturge | 68 | Aspects, vis, essentia, infusion, golems and the eldritch |
 | Magic & Farming | Equivox | 49 | EMC, transmutation, Dark and Red Matter |
 | Magic & Farming | Roots Classic | 16 | Herbs, powders, spells and rituals |
 | Magic & Farming | EvilCraft | 18 | Blood, spirits, werewolves and brooms |
 | Exploration | Allthemodium | 39 | Allthemodium, Vibranium and Unobtainium, the Mining Dimension, The Other and The Beyond |
-| Exploration | Aquaculture 2 | 49 | Rods, tackle, bait and fish from every biome |
+| Exploration | Aquaculture 2 | 48 | Rods, tackle, bait and fish from every biome |
 | Exploration | The Aether II | 76 | Floating islands, metals, creatures, ruins and biomes |
 | Exploration | The Twilight Forest | 72 | The boss path from the Naga to the Snow Queen and beyond |
 | Exploration | Stellaris | 70 | Fuel, space suits, rockets, orbit and the Moon |
@@ -59,13 +61,14 @@ Finished quests give XP, items or a roll on a **reward table**. Click a reward t
 | Exploration | Wildlife | 17 | Living Things animals and the Variants & Ventures monsters |
 | Storage & Building | Storage | 63 | Sophisticated Storage, backpacks, drawers, Tom's Storage, pipes, magnets, DimStorage and compressed blocks |
 | Storage & Building | Building | 37 | Construction tools, Macaw's furniture, roofs and windows, Rechiseled, FramedBlocks |
-| Endgame | Endgame: Infinity | 25 | The five cores, the Creative Singularity, creative items, the Trophy of Infinity |
+| Endgame | Endgame: Infinity | 28 | The five cores, the Creative Singularity, creative items, the Trophy of Infinity |
+| Endgame | Trophy Checklist | 46 | Every ingredient of the Trophy of Infinity with the amount needed, on rings around the trophy like its 9x9 recipe |
 
 Details per chapter: [Chapter Guide](Chapter-Guide).
 
 ## The Seed Codex
 
-The Seed Codex lists every Mystical Agriculture seed that loads in GSPack, grouped into sections: Elemental, Tier 1 to 6, Mobs, Metals, Alloys, Gems, Mekanism, AE2, Ender IO, Tinkers, Twilight, Powah, Soulium and Allthemodium. Seeds are crafted on the Infusion Altar. Crops for mods that aren't in the pack are disabled, so they don't appear.
+The Seed Codex lists every Mystical Agriculture seed that loads in GSPack, grouped into sections: Elemental, Tier 1 to 6, Mobs, Metals, Alloys, Gems, Mekanism, AE2, Ender IO, Tinkers, Twilight, Powah, Soulium, Allthemodium and Ores From Other Mods. The Allthemodium seeds and the 16 mod-ore seeds (Stellaris, The Aether II, EvilCraft, LTX Industries, Occultism, AllTheOres, Just Dire Things and Aquaculture metals) are GSPack's own crops, see [KubeJS Additions](KubeJS-Additions#extra-mystical-agriculture-crops). Seeds are crafted on the Infusion Altar. Crops for mods that aren't in the pack are disabled, so they don't appear.
 
 ## Missing quest progress or textures?
 

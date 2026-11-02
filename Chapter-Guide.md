@@ -19,6 +19,16 @@ Vanilla progression with pack-specific tips: from punching a tree to netherite g
 - **Netherite Pickaxe**: needed to start the Allthemodium chapter
 - **Free the End** (Ender Dragon): unlocks the **Endgame** chapter
 - Note: the worldgen mods make structures much bigger. YUNG's fortresses and strongholds are real dungeons.
+- **Punch a Tree** accepts 16 logs of any kind, also the wood of other mods.
+
+### GSPack Progression
+A hand-placed **map of the whole pack**, and the only chapter that shows its dependency lines. A shared start (iron, the Tinkers' Smeltery, the Nether, diamonds) splits into three roads:
+
+- **Technology:** Mekanism machines, AE2 and Oritech, elite circuits and Antimatter
+- **Magic:** Mystical Agriculture, Thaumaturge and Apotheosis, up to Supremium and Insanium
+- **Exploration:** The End, the Aether, the Twilight Forest, Allthemodium, the Moon and Unobtainium, with **Equivox** branching off after Allthemodium
+
+The roads meet at the **Elite Crafting Table**, then lead through the Creative Singularity and the Ultimate Singularity to the **Trophy of Infinity**. Each milestone completes on its own when you have the item and names the chapter with the details.
 
 ---
 
@@ -77,6 +87,22 @@ Real railways: a Coke Oven and Blast Furnace for steel, the Rolling Machine for 
 
 Handy gadgets from several small mods: **Time in a Bottle** (speed up machines and crops), the **Energy Meter**, **Pylons** (harvester, infusion, interdiction and expulsion pylons), **Dark Utilities** (vector plates, damage plates and mob filters for mob farms) and **Potions Master** (the Mortar & Pestle, and remedies that cure Poison, Wither and Mining Fatigue).
 
+### Just Dire Things
+*Sections: Goo · Ferricore · Blazegold · Celestigem · Eclipse Alloy · Fuel, Fluids & Time · Machines · Abilities · Wands & Gadgets* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/just-dire-things)
+
+Everything starts with **Goo**: a living block that slowly transforms the block next to it. Each goo tier (Primogel, Blazebloom, VoidShimmer, Shadowpulse) can transform better blocks:
+
+| Goo | Turns | Into |
+|---|---|---|
+| Primogel (tier 1) | an iron block | Raw Ferricore Ore |
+| Blazebloom (tier 2) | a gold block | Raw Blazegold Ore |
+| VoidShimmer (tier 3) | a diamond block | Raw Celestigem Ore |
+| Shadowpulse (tier 4) | a netherite block | Raw Eclipse Alloy Ore |
+
+Each metal has its own tools and armor, upgraded with smithing templates, which hold **ability upgrades** (Ore Miner, Hammer, Tree Feller, movement, and Flight and Death Protection on an Eclipse Alloy chestplate). The chapter also covers better coal, Polymorphic Fluid and the fluids made from it, Time Crystals and the **Time Wand**, the **Portal Gun**, the machines (breakers, placers, clickers, sensors, generators), the wands, and finally the **Paradox Machine**. JEI shows every goo conversion under *Goo Spreading Recipes*.
+
+Ferricore, Blazegold, Celestigem and Eclipse Alloy can also be grown with GSPack's own seeds (Seed Codex).
+
 ---
 
 ## Magic & Farming
@@ -90,6 +116,8 @@ Essence tiers from Inferium to Supremium and **Insanium** (Mystical Agradditions
 
 ### Seed Codex · Endgame
 A quest for every seed in the pack, grouped by tier and by mod. See [Quest Book](Quest-Book#the-seed-codex).
+
+GSPack adds its own crops with Mystical Customization: **Allthemodium**, **Vibranium** and **Unobtainium** (each needs its own Crux block under the farmland), and an **Ores From Other Mods** section with 16 seeds for metals from Stellaris, The Aether II, EvilCraft, LTX Industries, Occultism, AllTheOres, Just Dire Things and Aquaculture. See [KubeJS Additions](KubeJS-Additions#extra-mystical-agriculture-crops).
 
 **Endgame:** the **Nether Star** and **Unobtainium** seed quests unlock the Verdant Core.
 
@@ -111,6 +139,8 @@ Vis crystals, Salis Mundus and the Thaumonomicon; research, wands and the aura; 
 *Sections: Equivalent Exchange · Transmutation · Power & Fuel · Dark & Red Matter · Rings & Artifacts* · [Mod page](https://www.curseforge.com/minecraft/mc-mods/equivox)
 
 Equivalent exchange: every item has an **EMC** value. Burn items into EMC at the Transmutation Table and create anything you've learned. Covers the Philosopher's Stone, condensers, collectors and relays, Klein Stars, **Dark Matter** and **Red Matter** gear, rings and Gem Armor.
+
+In GSPack, Equivox follows **Allthemodium**: the Philosopher's Stone needs an Allthemodium Ingot, Dark Matter needs Vibranium and Red Matter needs Unobtainium. The condensers and the Dark Matter Pedestal are crafted in Extended Crafting tables. Full list: [KubeJS Additions](KubeJS-Additions#equivox).
 
 **Endgame:** *Red Matter* unlocks the Arcane Core.
 
@@ -137,7 +167,7 @@ Three rare metals, each needing the pickaxe of the one before:
 - **Vibranium** (Allthemodium pickaxe): the Nether and The Other
 - **Unobtainium** (Vibranium pickaxe): the End Highlands, the outer islands of The End
 
-Travel with the Teleport Pad to the Mining Dimension and The Other. **The Beyond** is an optional quest: it's an empty void dimension for building, not a place to find ore. Defeat the **Piglich** and fuse the metals into alloys. GSPack adds a crafting-table alloy recipe: see [KubeJS Additions](KubeJS-Additions#allthemodium-alloys). Ore locations in detail: [Dimensions](Dimensions#where-the-allthemodium-metals-are).
+Travel with the Teleport Pad to the Mining Dimension and The Other. **The Beyond** is an optional quest: it's an empty void dimension for building, not a place to find ore. Defeat the **Piglich** and fuse the metals into alloys. GSPack adds a crafting-table alloy recipe, and the **alloy tools** (which have no recipe of their own) are crafted in Extended Crafting tables: see [KubeJS Additions](KubeJS-Additions#allthemodium-alloys-and-alloy-tools). The metals can also be grown with GSPack's Allthemodium seeds. Ore locations in detail: [Dimensions](Dimensions#where-the-allthemodium-metals-are).
 
 **Endgame:** *Unobtainium Ingot* and *The Piglich* unlock the Dimensional Core.
 
@@ -216,4 +246,7 @@ Construction Sticks, Building Gadgets 2 (building, exchanging, copy and paste), 
 ### Endgame: Infinity
 *Sections: The Final Goal · The Five Cores · The Singularity · Creative Items · Trophy of Infinity*
 
-Unlocks after you defeat the Ender Dragon. Craft five cores, combine them into a **Creative Singularity**, use singularities to craft **creative items**, and finally the **Trophy of Infinity**. Full recipes and unlock requirements: [Endgame Guide](Endgame-Guide).
+Unlocks after you defeat the Ender Dragon. Craft five cores, combine them into a **Creative Singularity**, use singularities to craft **creative items** in the Elite Crafting Table, and finally the **Trophy of Infinity** in the Ultimate Crafting Table. Full recipes and unlock requirements: [Endgame Guide](Endgame-Guide).
+
+### Trophy Checklist
+A quest for **every ingredient** of the Trophy of Infinity, with the amount you need. It's laid out as a target, like the 9x9 recipe: the trophy in the middle, then rings for the Extended Crafting and compressed materials, the eight creative items, the capstone item of 20 mods, and the eight Twilight Forest boss trophies. The trophy quest in the middle unlocks when every ingredient is done.
