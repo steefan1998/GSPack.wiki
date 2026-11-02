@@ -98,9 +98,9 @@ After installing, run `/ftbquests reload` in-game and press F3 + T to reload tex
 1. Update the mods in your instance and sync: `tools\sync-from-instance.ps1`.
 2. Track the mod changes:
    ```powershell
-   powershell -ExecutionPolicy Bypass -File tools\track-mods.ps1 -Version 0.3
+   powershell -ExecutionPolicy Bypass -File tools\track-mods.ps1 -Version 0.4
    ```
-   This saves `modlists/0.3.json` and adds what was added, removed and updated to `MOD-CHANGELOG.md`.
+   This saves `modlists/0.4.json` and adds what was added, removed and updated to `MOD-CHANGELOG.md`.
 3. Rebuild the quest book if you changed `tools/content/`.
 4. Add a section for the version to `CHANGELOG.md`: new and changed quest chapters, KubeJS and tool changes.
 5. Export the pack and upload it to CurseForge.

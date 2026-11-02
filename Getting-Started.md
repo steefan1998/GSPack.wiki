@@ -4,7 +4,7 @@ GSPack is published on [CurseForge](https://www.curseforge.com/members/steef_an/
 
 1. Install the [CurseForge app](https://www.curseforge.com/download/app) (or another launcher that can import CurseForge packs, such as Prism Launcher).
 2. Search for **GSPack** and click **Install**. The launcher installs Minecraft 26.1.2, NeoForge and all mods for you.
-3. **Give the game enough memory.** With 274 mods, set at least **8 GB** of RAM in the launcher (in the CurseForge app: the Minecraft settings, under *Java Settings > Allocated Memory*). More helps if you use shaders.
+3. **Give the game enough memory.** With 275 mods, set at least **8 GB** of RAM in the launcher (in the CurseForge app: the Minecraft settings, under *Java Settings > Allocated Memory*). More helps if you use shaders.
 4. Launch. The first start takes a while.
 
 You'll see a custom GSPack title screen (see [Pack Customizations](Pack-Customizations#main-menu)).
@@ -40,6 +40,7 @@ Nothing is forced. Play the chapters in any order you like. See the [Chapter Gui
 | **M** | FTB Chunks map, where you claim chunks |
 | **Ultimine** key (set it in *Options > Controls*) | Hold while mining to break a whole vein or tree (FTB Ultimine). It costs extra hunger. |
 | Hold **G** on an AE2 item | Open its page in the AE2 in-game guide |
+| **F6** | Switch the Clarity Shader profile (Off, Low, Medium, High, Max, Auto) |
 
 If two mods use the same key, **Controlling** adds a search bar and conflict view to the Controls screen.
 
@@ -56,6 +57,7 @@ Most big mods have their own guide in the game. These are usually more up to dat
 | LTX Industries | *Guide Tablet* item |
 | Roots Classic | *Runic Tablet* item |
 | EvilCraft | *Origins of Darkness* (feed a Darkened Apple to an animal, then throw a book at the anomaly) |
+| Living Things | *Lexicon* (craft it from a book and lapis lazuli) |
 | Oritech | Oritech's in-game book and the JEI info tabs |
 | Mekanism multiblocks | *Just Enough Mekanism Multiblocks* shows build layouts in JEI |
 

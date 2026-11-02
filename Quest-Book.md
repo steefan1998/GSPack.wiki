@@ -1,4 +1,4 @@
-GSPack's quest book (FTB Quests) has **1,316 quests** in **25 chapters**, all in English. It's your guide through the pack: every chapter explains a mod step by step, from the first item to its endgame.
+GSPack's quest book (FTB Quests) has **1,337 quests** in **26 chapters**, all in English. It's your guide through the pack: every chapter explains a mod step by step, from the first item to its endgame.
 
 ## How quests work
 
@@ -42,7 +42,7 @@ Finished quests give XP, items or a roll on a **reward table**. Click a reward t
 | Technology | Tinkers' Construct | 43 | The smeltery, casting, modular tools and alloys |
 | Technology | LTX Industries | 51 | Chemistry, ore processing, fabrication, turrets, Epsilon gear |
 | Technology | Railcraft Reborn | 19 | Steel, tracks, steam boilers, locomotives and signals |
-| Technology | Utilities | 9 | Time in a Bottle, Pylons, Dark Utilities, Energy Meter |
+| Technology | Utilities | 12 | Time in a Bottle, Pylons, Dark Utilities, Energy Meter, Potions Master |
 | Magic & Farming | Mystical Agriculture | 45 | Essence tiers, the Infusion Altar, gear and Awakening |
 | Magic & Farming | Seed Codex | 137 | A quest for every seed you can grow in GSPack |
 | Magic & Farming | Apotheosis | 51 | Enchanting stats, affix loot, gems, adventure, spawners |
@@ -56,8 +56,9 @@ Finished quests give XP, items or a roll on a **reward table**. Click a reward t
 | Exploration | The Twilight Forest | 72 | The boss path from the Naga to the Snow Queen and beyond |
 | Exploration | Stellaris | 70 | Fuel, space suits, rockets, orbit and the Moon |
 | Exploration | Dungeons & Structures | 98 | Dungeons, temples, towns and ruins from the worldgen mods |
+| Exploration | Wildlife | 17 | Living Things animals and the Variants & Ventures monsters |
 | Storage & Building | Storage | 63 | Sophisticated Storage, backpacks, drawers, Tom's Storage, pipes, magnets, DimStorage and compressed blocks |
-| Storage & Building | Building | 36 | Construction tools, Macaw's furniture, roofs and windows, Rechiseled, FramedBlocks |
+| Storage & Building | Building | 37 | Construction tools, Macaw's furniture, roofs and windows, Rechiseled, FramedBlocks |
 | Endgame | Endgame: Infinity | 25 | The five cores, the Creative Singularity, creative items, the Trophy of Infinity |
 
 Details per chapter: [Chapter Guide](Chapter-Guide).

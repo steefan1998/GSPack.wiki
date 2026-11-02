@@ -12,6 +12,16 @@ GSPack replaces the title screen with **FancyMenu**:
 
 Files: `config/fancymenu/customization/gspack_title_screen.txt` (layout) and `config/fancymenu/assets/gspack/` (textures). FancyMenu is client-only, so servers don't need it.
 
+## Clarity Shader
+
+GSPack includes **Clarity Shader**, a shader mod by the GSPack author: bloom, god rays, water reflections and color grading, without having to install a shader pack.
+
+- It starts **off**. Press **F6** to switch between the profiles: Off, Low, Medium, High, Max and **Auto**.
+- **Auto** watches your frame rate while you play and adjusts the quality to reach a target FPS (60 by default).
+- More settings (each effect separately, the Auto target, Distant Horizons support) are in its config screen, or in `config/clarityshader-client.toml`.
+
+The pack also still includes Iris with the BSL and Complementary shader packs (see the [Mod List](Mod-List#shaders--resource-packs-7)), under *Options > Video Settings > Shader Packs*.
+
 ## Endgame: craftable creative items
 
 Creative items from Mekanism, AE2, Oritech, Powah, Mystical Agradditions, Sophisticated Storage and Backpacks, Storage Drawers, Functional Storage and Pipez are **craftable** in GSPack, using a Creative Singularity. Their original recipes are removed. See the [Endgame Guide](Endgame-Guide).

@@ -73,9 +73,9 @@ New metals and slatesteel, digital furnaces, a multi-step ore processing line (c
 Real railways: a Coke Oven and Blast Furnace for steel, the Rolling Machine for rails, reinforced and high-speed track, track kits, item loaders, a steam boiler, steam and electric locomotives, signals, the Tunnel Bore and the World Spike chunk loader.
 
 ### Utilities
-*Sections: Gadgets · Pylons · Dark Utilities*
+*Sections: Gadgets · Pylons · Dark Utilities · Potions Master*
 
-Handy gadgets from several small mods: **Time in a Bottle** (speed up machines and crops), the **Energy Meter**, **Pylons** (harvester, infusion, interdiction and expulsion pylons) and **Dark Utilities** (vector plates, damage plates and mob filters for mob farms).
+Handy gadgets from several small mods: **Time in a Bottle** (speed up machines and crops), the **Energy Meter**, **Pylons** (harvester, infusion, interdiction and expulsion pylons), **Dark Utilities** (vector plates, damage plates and mob filters for mob farms) and **Potions Master** (the Mortar & Pestle, and remedies that cure Poison, Wither and Mining Fatigue).
 
 ---
 
@@ -188,6 +188,11 @@ A travel log with a quest for each structure type from the worldgen mods: YUNG's
 
 Tip: Nature's Compass and Explorer's Compass make these much easier to find.
 
+### Wildlife
+*Sections: Living Things · Variants & Ventures* · [Living Things](https://www.curseforge.com/minecraft/mc-mods/living-things) · [Variants & Ventures](https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures)
+
+New creatures all over the world. **Living Things** adds animals in many biomes, with the **Lexicon** (a book and lapis lazuli) as its guide: elephants, giraffes, lions and ostriches in the savanna, monkeys and koalas in the jungle, crabs on beaches, sharks and seahorses in the oceans, penguins in the snow, Shroomies on mushroom islands and the Baby Ender Dragon in The End. **Variants & Ventures** adds four monsters: the **Gelid** (frozen biomes), **Murk** (warm oceans), and **Thicket** and **Verdant** (jungles). They also appear in Trial Chamber spawners. Defeat all four for **Monster Hunter**.
+
 ---
 
 ## Storage & Building
@@ -202,7 +207,7 @@ The last section adds **DimStorage** (chests and tanks that share their contents
 ### Building
 *Sections: Build Tools · Furniture & Lights · Structure · Decoration*
 
-Construction Sticks, Building Gadgets 2 (building, exchanging, copy and paste), the RFTools Builder; Macaw's furniture, lights, roofs, windows, doors, stairs, fences, bridges and paths; Rechiseled and FramedBlocks. Ends with **Master Builder**.
+Construction Sticks, Building Gadgets 2 (building, exchanging, copy and paste), the RFTools Builder; Macaw's furniture, lights, roofs, windows, doors, stairs, fences, bridges and paths; Rechiseled and FramedBlocks; wind chimes and glass bells from Chimes. Ends with **Master Builder**.
 
 ---
 
