@@ -1,20 +1,21 @@
 The easiest way to run a GSPack server is **[GSPackServerInstaller](https://github.com/steefan1998/GSPackServerInstaller)**. It builds a ready-to-run server on Windows, Linux or macOS. No CurseForge API key is needed.
 
-> **Download:** [GSPackServerInstaller v0.2](https://github.com/steefan1998/GSPackServerInstaller/releases/latest) (supports GSPack 0.2, Minecraft 26.1.2). Get `GSPackServerInstaller-v0.2.zip` under **Assets**.
+> **Download:** [GSPackServerInstaller v0.3](https://github.com/steefan1998/GSPackServerInstaller/releases/latest) (every GSPack release, Minecraft 26.1.2). Get `GSPackServerInstaller-v0.3.zip` under **Assets**. On Windows it includes a program, `GSPackInstaller.exe`.
 
 > Using a hosting panel? See **[Server Setup: AMP Panel](Server-Setup-AMP)** for CubeCoders AMP. Other panels (Pterodactyl, etc.) work the same way with the `-FilesOnly` option below.
 
 ## What the installer does
 
-1. Uses a local GSPack export zip (for example `GSPack-0.2.zip`), or downloads the latest GSPack from CurseForge (project `1777849`).
+1. Downloads the latest GSPack release from CurseForge (project `1777849`), or any older version you pick, or uses a local export zip. Dev builds are never used. It tells you when a newer GSPack is out.
 2. Downloads every mod in the pack's `manifest.json`.
    - If a mod can't be downloaded automatically, the installer **opens that mod's download page** in your browser so you can get it by hand.
    - **Client-only mods are skipped** (for example Sodium, Iris and FancyMenu), as are resource packs and shader packs.
    - Mods tagged client-only on CurseForge that still add blocks or recipes (for example **Equivox**) are **kept**, because players can't join without them.
 3. Copies the overrides: `config/`, `kubejs/` and similar folders, plus any `server-overrides`.
 4. Installs **NeoForge**.
-5. Downloads a portable **Java** (Temurin) if the right version isn't installed (GSPack 0.2 needs Java 25).
+5. Downloads a portable **Java** (Temurin) if the right version isn't installed (GSPack needs Java 25).
 6. Writes `start.bat` / `start.sh` (with auto-restart), `user_jvm_args.txt` (**8 GB RAM**) and `eula.txt`.
+7. Adds the GSPack `server-icon.png` for the server list.
 
 ## Requirements
 
@@ -26,22 +27,33 @@ The easiest way to run a GSPack server is **[GSPackServerInstaller](https://gith
 
 ## Quick start
 
-1. Download `GSPackServerInstaller-v0.2.zip` from the [latest release](https://github.com/steefan1998/GSPackServerInstaller/releases/latest) and unzip it.
-2. Put the pack zip (for example `GSPack-0.2.zip`) next to `Build-ServerPack.bat`, or leave it in your Downloads folder.
-3. Run it.
+### Windows: the program
 
-   **Windows:** double-click `Build-ServerPack.bat`. It uses the newest `GSPack-*.zip` next to it or in Downloads, and only downloads from CurseForge if there is none. You can also drag a pack zip onto it, or run:
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File .\Build-ServerPack.ps1 -Zip .\GSPack-0.2.zip -AcceptEula
-   ```
+1. Download `GSPackServerInstaller-v0.3.zip` from the [latest release](https://github.com/steefan1998/GSPackServerInstaller/releases/latest) and unzip it. Keep all files together.
+2. Start **`GSPackInstaller.exe`**. Windows may warn because the program isn't signed: click **More info → Run anyway**.
+3. Leave **Latest from CurseForge** selected (or pick a version) and click **Build / Update server**.
+4. Click **Server console** to run the server inside the program: you see the live log, can type commands (for example `op <name>`) and **Stop** saves the world first. **Start server** runs it in its own window instead. The first time you're asked to accept the [Minecraft EULA](https://aka.ms/MinecraftEULA).
 
-   **Linux / macOS:**
-   ```bash
-   ./build-serverpack.sh --zip GSPack-0.2.zip --accept-eula
-   ```
-   `-AcceptEula` / `--accept-eula` sets `eula=true`, which means you agree to the [Minecraft EULA](https://aka.ms/MinecraftEULA). With a double-click, set `eula=true` in `GSPackServer\eula.txt` yourself.
-4. Start the server: `GSPackServer\start.bat` (Windows) or `GSPackServer/start.sh` (Linux/macOS).
-5. Players connect on the default port **25565**. Open or forward that port on your router or firewall if friends join over the internet.
+The program shows which GSPack version is installed and the newest one on CurseForge, so you can see when there's an update.
+
+### Windows: the menu
+
+Double-click `Build-ServerPack.bat` for the same options in a text menu: build or update, choose a version, build from a local zip, start the server, open the server folder, files only, and settings (RAM, EULA). Or run it directly:
+```powershell
+powershell -ExecutionPolicy Bypass -File .\Build-ServerPack.ps1 -AcceptEula
+```
+
+### Linux / macOS
+
+```bash
+chmod +x build-serverpack.sh
+./build-serverpack.sh --accept-eula
+```
+`-AcceptEula` / `--accept-eula` sets `eula=true`, which means you agree to the [Minecraft EULA](https://aka.ms/MinecraftEULA). Start the server with `GSPackServer/start.sh`.
+
+### Connecting
+
+Players connect on the default port **25565**. Open or forward that port on your router or firewall if friends join over the internet.
 
 The first start takes a few minutes while NeoForge and all mods load and the world generates.
 
@@ -50,7 +62,9 @@ The first start takes a few minutes while NeoForge and all mods load and the wor
 | PowerShell | bash | What it does | Default |
 |---|---|---|---|
 | `-Zip <file>` | `--zip <file>` | Build from a local CurseForge export zip | Download from CurseForge |
-| `-ProjectId` / `-FileId` | `--project` / `--file` | Use a specific CurseForge project or pack version | GSPack (`1777849`), latest version |
+| `-Version <x>` | `--version <x>` | Build a specific GSPack version, for example `0.3` | Latest release |
+| `-ListVersions` | `--list` | List the GSPack versions on CurseForge and the installed one | |
+| `-ProjectId` / `-FileId` | `--project` / `--file` | Use a specific CurseForge project or pack file | GSPack (`1777849`), latest version |
 | `-OutDir <dir>` | `--out <dir>` | Output folder | `GSPackServer` |
 | `-AcceptEula` | `--accept-eula` | Set `eula=true` | Off |
 | `-RamMB <mb>` | `--ram <mb>` | Server memory in MB | `8192` (8 GB) |
@@ -73,13 +87,17 @@ The first start takes a few minutes while NeoForge and all mods load and the wor
 | `world/` | **Kept** when you rebuild |
 | `skipped-client-mods.txt` | Mods left out as client-only |
 | `failed-mods.txt` | Mods that could not be downloaded |
+| `pack-version.txt` | The GSPack version this server was built with (used for the update check) |
+| `server-icon.png` | The GSPack icon in the server list. Replace it with your own if you like; it's kept on rebuild. |
 
 Downloads are cached in `.cache/`, so rebuilds are fast.
 
 ## Updating to a new pack version
 
+The program, the menu and every build check CurseForge and tell you when a newer GSPack is out.
+
 1. **Stop the server** and make a backup of `world/` (FTB Backups also keeps copies in `ftbackups3/`).
-2. Run the installer again (with the new zip if you use `-Zip`).
+2. Build again with the latest version: **Build / Update server** in the program, **1** in the menu, or the script without `-Zip` / `-Version`. It shows `Updating server: GSPack 0.3 -> GSPack 0.4`.
 3. Start the server.
 
 `mods/` is rebuilt, `extra-mods/` is copied in again, and your world, `server.properties` and whitelist stay as they are. Quest progress is kept, because quest IDs don't change between versions.
