@@ -135,5 +135,6 @@ To convert the whole world at once, even areas nobody visits, update the server 
 It always shows a dry run first and asks before it writes anything. Not using the installer? The same tool is `tools/convert-world.ps1` in the [GSPack repository](https://github.com/steefan1998/GSPack): `powershell -ExecutionPolicy Bypass -File convert-world.ps1 -World <server or world folder> [-DryRun]` (or `-Interactive -Pick` for a folder picker, a dry run and a question before it writes).
 
 - It converts placed blocks in every dimension, items in chests and machines, dropped items, player inventories and saved mod data.
+- It works on any old world: the id tables are built in, so the world doesn't need a GSPack 0.5 `kubejs` folder next to it.
 - It refuses to run while the world is in use. Every file it changes is copied to `world/gspack-convert-backup` first; delete that folder once the world works.
 - Make a normal backup of the world before you start anyway.
