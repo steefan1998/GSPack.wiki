@@ -2,7 +2,9 @@ GSPack's quest book (FTB Quests) has **1,484 quests** in **29 chapters**, all in
 
 ## How quests work
 
-- **Item tasks** check your inventory automatically. Items are **not** taken from you.
+- **Item tasks** check your inventory automatically, every few seconds, so items you already carry count too. Items are **not** taken from you.
+- Tasks for a metal, dust or other material that several mods make say **(any mod)** and accept every mod's version.
+- The first quest of every chapter has no requirements: you can start any chapter at any time.
 - **Checkmark tasks** complete when you click them. They're usually explanations.
 - **Dimension, biome, structure and kill tasks** complete when you go somewhere or defeat something.
 - A quest unlocks once the quests it's connected to are done. **Optional** quests are side quests: you don't need them to continue.

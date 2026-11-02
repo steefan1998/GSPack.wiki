@@ -32,6 +32,14 @@ Join the same FTB Team to share quest progress (`/ftbteams`). For a world that's
 - Lower the render distance. Sodium's video settings have many more options.
 - Turn off shaders (Iris) if you use them.
 
+### Where did Mekanism's osmium (or Railcraft's steel) go?
+
+GSPack 0.5 keeps one item per material, mostly the AllTheOres version. Recipes accept any mod's version and give the AllTheOres one, and JEI only shows that one. Old items in your inventory and in chests you open turn into the AllTheOres item on their own. See [Pack Customizations](Pack-Customizations#one-item-per-material).
+
+### A quest doesn't complete although I have the items
+
+Wait a few seconds: the quest book checks your inventory every 5 seconds. Material tasks marked *(any mod)* take every mod's version. If it still doesn't complete, run `/ftbquests reload` (operator) and report it.
+
 ## Problems
 
 **Quest banners or icons are missing.**

@@ -35,5 +35,5 @@ This wiki covers what GSPack itself adds and changes. For how a mod works on its
 
 - **Download the pack:** [CurseForge](https://www.curseforge.com/members/steef_an/projects)
 - **Pack configuration:** [steefan1998/GSPack](https://github.com/steefan1998/GSPack)
-- **Server installer:** [steefan1998/GSPackServerInstaller](https://github.com/steefan1998/GSPackServerInstaller), download the [latest release (v0.3)](https://github.com/steefan1998/GSPackServerInstaller/releases/latest)
+- **Server installer:** [steefan1998/GSPackServerInstaller](https://github.com/steefan1998/GSPackServerInstaller)
 - **What changed per version:** [CHANGELOG.md](https://github.com/steefan1998/GSPack/blob/main/CHANGELOG.md), with every mod change in [MOD-CHANGELOG.md](https://github.com/steefan1998/GSPack/blob/main/MOD-CHANGELOG.md)

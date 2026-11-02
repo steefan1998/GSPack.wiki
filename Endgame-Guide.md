@@ -10,7 +10,7 @@ All items and recipes on this page are added by GSPack with KubeJS (see [KubeJS 
 
 ## Unlocking the Endgame chapter
 
-The **Endgame: Infinity** chapter opens after you defeat the **Ender Dragon** (*Free the End* in Getting Started). Each core quest also needs the final quests of the matching chapters. The recipes themselves work at any time, but the quest book shows you what to aim for. The **GSPack Progression** chapter shows the whole road to the trophy, and the **Trophy Checklist** chapter tracks every ingredient.
+The **Endgame: Infinity** chapter is open from the start, like every chapter: its first quest has no requirements. Each core quest also needs the final quests of the matching chapters. The recipes themselves work at any time, but the quest book shows you what to aim for. The **GSPack Progression** chapter shows the whole road to the trophy, and the **Trophy Checklist** chapter tracks every ingredient.
 
 ## The five cores
 

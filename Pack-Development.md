@@ -28,6 +28,8 @@ All tools are PowerShell scripts. Run them from the repository root:
 | `tools/make-item-textures.ps1` | Generates the endgame item textures |
 | `tools/make-menu-textures.ps1` | Generates the main menu textures |
 | `tools/make-menu-layout.ps1` | Generates the FancyMenu title screen layout |
+| `tools/make-ore-loot.ps1` | Writes the ore loot tables that make other mods' ores drop AllTheOres materials (re-run after adding ore mods) |
+| `tools/convert-world.ps1` | Converts a world to the unified materials while the server is stopped (`-DryRun`, `-Interactive`, `-Pick`); the GSPack Server Installer ships it as *Convert World* |
 
 ## Editing quests
 
@@ -61,7 +63,7 @@ Chapter '<key>' '<title>' '<icon item>' '<group>' '<subtitle>' [-hidelines] [-sh
 Q '<key>' '<title>' '<tasks>' '<dependencies>' '<rewards>' -desc '<text>' [-sub '<subtitle>'] [-opt] [-icon '<item>'] [-size 1.5] [-shape 'hexagon'] [-pos 'x,y']
 ```
 
-- **Tasks** (separated by `;`): `ns:item*N`, `check`, `dim:<id>`, `biome:<id>`, `kill:<entity>*N`, `struct:<id or #tag>`, `adv:<advancement>`, `levels:N`, `look:<block>`, `stage:<name>[@<icon>][|<title>]` (a KubeJS player stage, FTB Quests type `gamestage`)
+- **Tasks** (separated by `;`): `ns:item*N`, `check`, `dim:<id>`, `biome:<id>`, `kill:<entity>*N`, `struct:<id or #tag>`, `adv:<advancement>`, `levels:N`, `look:<block>`, `stage:<name>[@<icon>][|<title>]` (a KubeJS player stage, FTB Quests type `gamestage`), `tag:<item tag>*N@<icon>[|<title>]` (N items of any mod's version of a material; the build writes the KubeJS stage script `gspack_quest_tags.js`). Item tasks for a unified material become tag tasks automatically, and an item can carry data components: `ns:item[component.field=value]`
 - **Dependencies** (separated by `,`): a quest key in the same chapter, or `chapter/key` for a quest in another chapter
 - **Rewards** (separated by `;`): `xp:N`, `lvl:N`, `table:<name>` (random roll), `choice:<name>` (player picks), `ns:item*count`
 - **Description:** `|` starts a new line, `{@pagebreak}` starts a new page, and `&` colour codes work (`&6` gold, `&e` yellow, `&r` reset, …)

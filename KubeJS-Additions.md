@@ -10,8 +10,15 @@ GSPack uses **[KubeJS](https://kubejs.com/)** to add its own items and recipes. 
 | [`server_scripts/gspack_mystical_seeds.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_mystical_seeds.js) | Server | Essence recipes for GSPack's 19 extra crops, and the crux recipes |
 | [`server_scripts/gspack_compressed_fixes.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_compressed_fixes.js) | Server | Makes every All The Compressed block the endgame needs craftable |
 | [`server_scripts/gspack_broken_recipe_fixes.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_broken_recipe_fixes.js) | Server | Re-adds mod recipes that don't load in 26.1 |
+| [`startup_scripts/gspack_unify_table.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/startup_scripts/gspack_unify_table.js) | Startup | The material unification table (113 materials) |
+| [`server_scripts/gspack_zz_unify.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_zz_unify.js) | Server | Every recipe outputs the preferred item and accepts any mod's version |
+| [`server_scripts/gspack_zz_unify_convert.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_zz_unify_convert.js) | Server | Converts duplicates in player inventories and opened chests |
+| [`server_scripts/gspack_zz_unify_blocks.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_zz_unify_blocks.js) | Server | Replaces duplicate ores and material blocks in chunks when they load |
+| [`server_scripts/gspack_quest_tags.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_quest_tags.js) | Server | Generated: stages for quest tasks that accept any mod's version of a material |
+| [`server_scripts/gspack_quest_detection.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_quest_detection.js) | Server | Lets the quest book see items you already carry (checks every 5 seconds) |
 | [`server_scripts/gspack_quest_stages.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_quest_stages.js) | Server | Player stages for quests (Punch a Tree: 16 logs of any kind) |
 | [`client_scripts/gspack_endgame_tooltips.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/client_scripts/gspack_endgame_tooltips.js) | Client | Tooltips for the endgame items |
+| [`client_scripts/gspack_unify_hide.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/client_scripts/gspack_unify_hide.js) | Client | Hides the duplicate materials in JEI |
 | [`client_scripts/gspack_crossmod_tooltips.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/client_scripts/gspack_crossmod_tooltips.js) | Client | The "GSPack:" tooltips on every changed item |
 
 Mystical Customization crop files are in [`config/mysticalcustomization/crops`](https://github.com/steefan1998/GSPack/tree/main/config/mysticalcustomization/crops). Textures are in `kubejs/assets/gspack/textures/` (`item/`, `block/`, and `quests/` for the quest book images).
@@ -245,10 +252,28 @@ The *ATM x Mystical Ag Support* mod was removed. GSPack now adds its own crops w
 
 The seeds and essences are registered by Mystical Agriculture, so their IDs are `mysticalagriculture:<crop>_seeds` and `mysticalagriculture:<crop>_essence` (for example `mysticalagriculture:dark_gem_essence`). The crux blocks are `gspack:allthemodium_crux`, `gspack:vibranium_crux` and `gspack:unobtainium_crux`.
 
+## Material unification
+
+Several mods make the same materials: silver comes from five mods, steel from six. The table in `startup_scripts/gspack_unify_table.js` picks one preferred item for each of 113 materials (ingots, nuggets, dusts, gems, plates, gears, raw materials and blocks): Minecraft first, then AllTheOres, then Mekanism, then the mod the material comes from.
+
+| Part | What it does |
+|---|---|
+| Recipes | Every recipe gives the preferred item and accepts any mod's version as input |
+| JEI | The 159 duplicates are hidden; raw materials and gems stay visible |
+| Mining | 35 ores of other mods drop the same as the matching AllTheOres ore (`kubejs/data/*/loot_table/blocks`) |
+| World generation | Ores that AllTheOres also has no longer generate (`kubejs/data/*/neoforge/biome_modifier`) |
+| Quests | Tasks for these materials accept every mod's version |
+| Existing worlds | Inventories and opened chests convert on their own, and so do ores and material blocks when a chunk loads. Server owners can convert a whole world offline: [Converting a world](Server-Setup#converting-a-world-from-before-05) |
+
+The table lives in a startup script because KubeJS only lets startup scripts write to `global`. Thaumaturge's cinnabar and the titanium ores are left alone: AllTheOres has no titanium, and Thaumaturge needs its own cinnabar for quicksilver.
+
 ## Recipe fixes
 
 - **All The Compressed:** the Antimatter Block (the base of Compressed Antimatter) had no recipe. 9 Antimatter Pellets now make one, and it breaks back into 9 pellets. Compressed Osmium and Steel Blocks take any osmium or steel block (Mekanism, Railcraft, Tinkers', Oritech or AllTheOres).
 - **Capacitor Additions** (Allthemodium, Vibranium and Unobtainium Capacitor) and **Grinding Ball Additions** (Allthemodium, Vibranium, Unobtainium and Infinite Grinding Ball) could not be crafted: their recipes use an ingredient format that Minecraft 26.1 no longer reads. KubeJS re-adds them with the same patterns (`kubejs/server_scripts/gspack_broken_recipe_fixes.js`).
+- **Hostile Neural Networks:** the seven Twilight Living Matter recipes (Cicada, Firefly, Liveroot, Moonworm, Raven Feather, Steeleaf, Torchberries) use the old ingredient format and are re-added the same way.
+- **Apotheosis:** ContinuumConstruct's Tinkers' tool entries in the affix loot are turned off (`kubejs/data/apotheosis`), so no Tinkers' tools come out of Apotheosis loot.
+- **Hostile Neural Networks:** the Deep Learner's Curios slot icon points to a texture in the right place (`kubejs/assets/hostilenetworks`).
 - Not fixed: the Dark Utilities rune templates (font changes for item names) need the Bookshelf library, which is not in the pack.
 
 ## For server owners and pack makers

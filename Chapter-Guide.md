@@ -1,6 +1,6 @@
 An overview of every quest book chapter: what it teaches, its sections, the big milestones, and how it connects to the [endgame](Endgame-Guide). The quest book itself explains each step. For deeper mod mechanics, follow the **Mod wiki** link of each chapter.
 
-Chapters marked with **Endgame** have quests that unlock one of the five endgame cores.
+Chapters marked with **Endgame** have quests that unlock one of the five endgame cores. The first quest of every chapter has no requirements, so you can start any chapter at any time.
 
 **Contents:** [Start](#start) · [Technology](#technology) · [Magic & Farming](#magic--farming) · [Exploration & Dimensions](#exploration--dimensions) · [Storage & Building](#storage--building) · [Endgame](#endgame)
 
@@ -17,7 +17,6 @@ How the quest book, rewards, JEI, teams, maps (JourneyMap and FTB Chunks), grave
 Vanilla progression with pack-specific tips: from punching a tree to netherite gear, the Ender Dragon, the Wither and a beacon. Also covers villages, ancient cities, trial chambers, waystones and backpacks.
 
 - **Netherite Pickaxe**: needed to start the Allthemodium chapter
-- **Free the End** (Ender Dragon): unlocks the **Endgame** chapter
 - Note: the worldgen mods make structures much bigger. YUNG's fortresses and strongholds are real dungeons.
 - **Punch a Tree** accepts 16 logs of any kind, also the wood of other mods.
 
@@ -246,7 +245,7 @@ Construction Sticks, Building Gadgets 2 (building, exchanging, copy and paste), 
 ### Endgame: Infinity
 *Sections: The Final Goal · The Five Cores · The Singularity · Creative Items · Trophy of Infinity*
 
-Unlocks after you defeat the Ender Dragon. Craft five cores, combine them into a **Creative Singularity**, use singularities to craft **creative items** in the Elite Crafting Table, and finally the **Trophy of Infinity** in the Ultimate Crafting Table. Full recipes and unlock requirements: [Endgame Guide](Endgame-Guide).
+Craft five cores, combine them into a **Creative Singularity**, use singularities to craft **creative items** in the Elite Crafting Table, and finally the **Trophy of Infinity** in the Ultimate Crafting Table. Full recipes and unlock requirements: [Endgame Guide](Endgame-Guide).
 
 ### Trophy Checklist
 A quest for **every ingredient** of the Trophy of Infinity, with the amount you need. It's laid out as a target, like the 9x9 recipe: the trophy in the middle, then rings for the Extended Crafting and compressed materials, the eight creative items, the capstone item of 20 mods, and the eight Twilight Forest boss trophies. The trophy quest in the middle unlocks when every ingredient is done.

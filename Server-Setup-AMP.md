@@ -7,7 +7,7 @@ The idea: **AMP installs NeoForge and manages Java and memory. You upload the GS
 ## What you need
 
 - An AMP installation with the **Minecraft** module, and permission to create or configure an instance
-- A PC with [GSPackServerInstaller](https://github.com/steefan1998/GSPackServerInstaller/releases/latest) (download `GSPackServerInstaller-v0.3.zip` from the latest release) to build the server files
+- A PC with [GSPackServerInstaller](https://github.com/steefan1998/GSPackServerInstaller) to build the server files
 - At least **8 GB of RAM** for the instance, plus some for the system
 
 ## Step 1: Build the server files

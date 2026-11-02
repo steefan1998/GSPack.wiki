@@ -7,6 +7,7 @@ GSPack replaces the title screen with **FancyMenu**:
 - A pixel-art dusk background with floating islands
 - The GSPack logo
 - Gold-trimmed buttons in a centred column
+- A **GSPack Wiki** button under *Mods* that opens this wiki
 - **GitHub** and **CurseForge** buttons that open the pack's pages
 - The Realms button is hidden
 
@@ -48,6 +49,18 @@ Check JEI for each one's recipe, tier and fuel.
 ## Mystical Agriculture crops
 
 Crops for mods that aren't in the pack are disabled, so only seeds you can actually grow appear in JEI and in the [Seed Codex](Quest-Book#the-seed-codex). GSPack adds 19 crops of its own with **Mystical Customization** (`config/mysticalcustomization/crops`): Allthemodium, Vibranium and Unobtainium (each with its own Crux block), and 16 seeds for the ores of other mods. See [KubeJS Additions](KubeJS-Additions#extra-mystical-agriculture-crops).
+
+## One item per material
+
+Many mods make the same metals, dusts and plates. GSPack keeps **one item per material**: Minecraft first, then AllTheOres, then Mekanism, then the mod the material comes from (Twilight Forest for Knightmetal, Stellaris for Titanium).
+
+- Every recipe gives the preferred item and accepts any mod's version, so nothing you already have is wasted.
+- JEI shows one item per material. Raw ores and gems stay visible.
+- Ores of other mods drop AllTheOres materials, and ores that AllTheOres also has no longer generate. Ores AllTheOres doesn't have (Titanium, Niobium, Iesnium, Firestone, Saltpeter, ...) still do.
+- Quest tasks for these materials accept every mod's version.
+- Worlds from 0.4 or older convert while you play. Server owners can convert the whole world at once: see [Converting a world](Server-Setup#converting-a-world-from-before-05).
+
+Details: [KubeJS Additions](KubeJS-Additions#material-unification).
 
 ## Structures
 

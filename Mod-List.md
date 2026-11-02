@@ -1,4 +1,4 @@
-GSPack 0.4 has **274 mods**. This wiki only covers what GSPack adds or changes. For how a mod itself works, follow its link below to the mod's own wiki or CurseForge page.
+GSPack 0.5 has **274 mods**. This wiki only covers what GSPack adds or changes. For how a mod itself works, follow its link below to the mod's own wiki or CurseForge page.
 
 - **Wiki / docs**: the mod's official wiki or documentation, where there is one.
 - **CurseForge**: the CurseForge project of the exact mod that's in the pack.
@@ -6,7 +6,7 @@ GSPack 0.4 has **274 mods**. This wiki only covers what GSPack adds or changes. 
 
 Several mods are ports to Minecraft 26.1 by other authors (for example the *Version Locked* Mekanism builds and *Continuum Construct*, the Tinkers' Construct port). The original mod's documentation still applies to them, with small differences.
 
-This page is generated from `modlists/0.4.json`. The exact jar file names are in [MODS.md](https://github.com/steefan1998/GSPack/blob/main/MODS.md).
+This page is generated from `modlists/0.5.json`. The exact jar file names are in [MODS.md](https://github.com/steefan1998/GSPack/blob/main/MODS.md).
 
 ## Technology (51)
 
@@ -79,7 +79,7 @@ This page is generated from `modlists/0.4.json`. The exact jar file names are in
 | Gateways To Eternity | 6.0.2 | [Wiki / docs](https://gist.github.com/Shadows-of-Fire/a45a2742b7a0842c50738d3df3ce8148) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gateways-to-eternity) |
 | Occultism | 1.260.4 | [Wiki / docs](https://minecraftoccultism.fandom.com/wiki/Minecraft-occultism) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism) |
 | Potentials | 0.11.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/potentials) |
-| PotionsMaster | 2.0.1 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/potionsmaster) |
+| PotionsMaster | 2.0.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/potionsmaster) |
 | Reliquary Reincarnations | 2.0.94 | [Wiki / docs](https://github.com/P3pp3rF1y/Reliquary/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reliquary-reincarnations) |
 | Roots Classic | 26.1.2-1.6.7 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/roots-classic) |
 | Thaumaturge | 1.0.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/thaumaturge) |
@@ -160,7 +160,7 @@ This page is generated from `modlists/0.4.json`. The exact jar file names are in
 | Sophisticated Backpacks | 3.26.18 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) |
 | Sophisticated Inventory Interactions | 0.1.19 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-inventory-interactions) |
 | Sophisticated Item Actions | 0.4.19 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-item-actions) |
-| Sophisticated Storage | 1.5.127 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) |
+| Sophisticated Storage | 1.5.129 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) |
 | Sophisticated Storage Allthemodium Upgrade | 3.0 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-allthemodium-tier) |
 | Sophisticated Storage In Motion | 0.10.39 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-in-motion) |
 | Storage Drawers | 26.1.0.2 | [Wiki / docs](https://github.com/jaquadro/StorageDrawers/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/storage-drawers) |
@@ -337,7 +337,7 @@ Libraries other mods need. You never interact with these directly.
 | Rhino | 2101.2.8-build.91 | [Wiki / docs](https://kubejs.com/) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rhino) |
 | Runelic | 26.1.2.3 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/runelic) |
 | ShatterLib | 0.7.0+26.1.2 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/shatterbyte-lib) |
-| Sophisticated Core | 1.5.24 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) |
+| Sophisticated Core | 1.5.26 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) |
 | SuperMartijn642's Config Library | 1.1.8 |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib) |
 | SuperMartijn642's Core Lib | 1.1.26+a |  | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib) |
 | TerraBlender | 26.1.2.0.3 | [Wiki / docs](https://github.com/Glitchfiend/TerraBlender/wiki) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge) |
