@@ -47,12 +47,12 @@ GSPack 0.7 includes **1,720 quests in 36 chapters**. Open the quest book from yo
 
 Complete a chapter's required quests to earn mastery. Optional quests do not block completion. Progress follows your FTB Quests team.
 
-- /mastery: your mastered chapters, in colour.
-- /mastery player <player>: another online player.
-- /mastery chapter ae2: online masters and completed teams, including offline teams.
-- /mastery list: all chapter keys.
+- `/mastery`: your mastered chapters, in colour.
+- `/mastery player <player>`: another online player.
+- `/mastery chapter ae2`: online masters and completed teams, including offline teams.
+- `/mastery list`: all chapter keys.
 
-All commands work without OP. Welcome includes an explanation quest. See [Mastery](Mastery).
+All commands work without OP. Welcome includes an explanation quest. See [Chapter Mastery](Mastery) for examples, colours, all 36 keys and troubleshooting.
 
 ## Detection and rewards
 

@@ -3,7 +3,7 @@
 **Playing**
 - [Getting Started](Getting-Started)
 - [Quest Book](Quest-Book)
-- [Mastery](Mastery)
+- [Chapter Mastery](Mastery)
 - [Chapter Guide](Chapter-Guide)
 - [Dimensions](Dimensions)
 - [Endgame Guide](Endgame-Guide)

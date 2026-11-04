@@ -12,6 +12,7 @@ This wiki covers what GSPack itself adds and changes. For how a mod works on its
 |---|---|
 | [Getting Started](Getting-Started) | Installing the pack, your first hour, keybinds and in-game guides |
 | [Quest Book](Quest-Book) | How quests and rewards work, plus all 36 chapters at a glance |
+| [Chapter Mastery](Mastery) | View completed chapters, check players and find command keys |
 | [Chapter Guide](Chapter-Guide) | What each chapter teaches, its milestones, and which chapters feed the endgame |
 | [Dimensions](Dimensions) | Every dimension in the pack and how to get there |
 | [Endgame Guide](Endgame-Guide) | The five cores, the Creative Singularity, creative items and the Trophy of Infinity |

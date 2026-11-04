@@ -73,3 +73,7 @@ FTB Backups makes backups automatically every 2 hours. They're in the `ftbackups
 ## Reporting bugs
 
 If something in GSPack itself is broken (a quest, a recipe or a config), open an issue on [steefan1998/GSPack](https://github.com/steefan1998/GSPack/issues). Include the pack version and, for crashes, the crash report or `logs/latest.log`.
+
+## Why is my mastery overview empty?
+
+`/mastery` only shows completed chapters; unfinished chapters are hidden. Mastery follows your current FTB Quests team. Use `/mastery player <player>` for an online player and `/mastery chapter ae2` for completed teams, including offline teams. See [Chapter Mastery](Mastery) for all commands and keys.
