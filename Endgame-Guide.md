@@ -203,3 +203,11 @@ Boss trophies, rare drops and LTX's infinite blocks had no recipe in their own m
 - **Compress early:** the double compressed blocks need hundreds of blocks each. Equivox condensers or AE2 autocrafting help a lot.
 - **Nether Stars** are used everywhere: in the Cosmic Core, the singularity, Nether Star Blocks and many seeds.
 - Finish each core's quests first if you want the quest rewards (each core quest gives 1,000 XP and an Epic Loot roll).
+
+## Changes in 0.7
+
+Arcane Core consumes three Void Metal ingots, two Godforged Pearls, two Red Matter blocks, a tier-4 Occultism Storage Stabilizer and a Primordial Pearl. Controller Base, Infused Lenses and Dimensional Matrix rituals use cross-mod ingredients while retaining their ritual mechanics.
+
+EMC excludes endgame items, ores/raw ores, machines, Mystical seeds and equipment. See [EMC Policy](EMC-Policy). Silicon unifies to AE2; bread crafts shapelessly from three wheat. Dark Matter equipment consumes Allthemodium equipment. Flux Goo movement compensation retains hazards.
+
+Thaumaturge 1.1.0 compatibility temporarily quarantines null-output recipes, which are logged and unavailable. Check JEI and the [release changelog](https://github.com/steefan1998/GSPack/blob/main/CHANGELOG.md) before planning an upgrade.

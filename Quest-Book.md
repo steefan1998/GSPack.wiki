@@ -1,79 +1,59 @@
-GSPack's quest book (FTB Quests) has **1,484 quests** in **29 chapters**, all in English. It's your guide through the pack: every chapter explains a mod step by step, from the first item to its endgame.
+# Quest book
 
-## How quests work
+GSPack 0.7 includes **1,720 quests in 36 chapters**. Open the quest book from your inventory. Chapters can be started independently; prerequisites stay within each chapter. Stable IDs retain existing progress.
 
-- **Item tasks** check your inventory automatically, every few seconds, so items you already carry count too. Items are **not** taken from you.
-- Tasks for a metal, dust or other material that several mods make say **(any mod)** and accept every mod's version.
-- The first quest of every chapter has no requirements: you can start any chapter at any time.
-- **Checkmark tasks** complete when you click them. They're usually explanations.
-- **Dimension, biome, structure and kill tasks** complete when you go somewhere or defeat something.
-- A quest unlocks once the quests it's connected to are done. **Optional** quests are side quests: you don't need them to continue.
-- Each chapter has a pixel-art header and section labels so you can find your way around.
+## Chapters
 
-### Playing in a team
+| Chapter | Quests | Focus |
+|---|---|---|
+| The Aether II | 76 | Floating islands, strange creatures and lost civilisations. |
+| Endgame: Infinity | 28 | Master every pillar of the pack and craft creative items. |
+| Mystical Agriculture | 45 | Grow your resources from magical seeds. |
+| Storage | 63 | Chests, drawers, backpacks, pipes and networks to keep it all organised. |
+| Welcome to GSPack | 10 | Start here! How the quest book, rewards and the pack work. |
+| Applied Energistics 2 | 77 | Digital storage, channels and automated crafting. |
+| Getting Started | 52 | Survive, gear up and conquer the Nether and the End. |
+| Building | 37 | Furniture, roofs, windows, paths and tools to build a beautiful base. |
+| Seed Codex | 153 | Every Mystical Agriculture seed you can grow in GSPack. |
+| Trophy Checklist | 46 | Everything the Trophy of Infinity needs, ring by ring, just like its 9x9 recipe. |
+| The Twilight Forest | 72 | Eternal twilight: strange creatures, treasures and mighty bosses. |
+| Apotheosis | 51 | Enchanting, affix loot, gems, adventure and spawners. |
+| Dungeons \& Structures | 98 | Visit the dungeons, temples, towns and ruins of the world. |
+| Extended Crafting | 44 | Bigger crafting grids, automation and the road to the Ultimate Singularity. |
+| GSPack Progression | 27 | The road through the pack: from your first crafting table to the Trophy of Infinity. |
+| Allthemodium | 39 | The rarest metals: Allthemodium, Vibranium and Unobtainium. |
+| Mekanism | 92 | Ore processing, chemistry, logistics, reactors and the MekaSuit. |
+| Oritech | 65 | Animated machines, addons, lasers, augments and particle physics. |
+| Thaumaturge | 69 | Research the arcane: aspects, vis, essentia, infusion and the eldritch. |
+| Aquaculture 2 | 48 | Rods, tackle, bait and dozens of fish from every biome. |
+| EvilCraft | 18 | Dark magic: blood, spirits, werewolves and brooms. |
+| Railcraft Reborn | 19 | Steel, tracks, steam and trains. |
+| Equivox | 49 | Equivalent exchange: turn matter into EMC, and EMC into anything. |
+| Stellaris | 70 | Build a space program: fuel, space suits, rockets and the Moon. |
+| Tinkers' Construct | 43 | Melt metals, cast parts and build tools that grow with you. |
+| LTX Industries | 51 | Chemistry, ore processing, fabrication, turrets and Epsilon gear. |
+| Roots Classic | 16 | Nature magic: herbs, powders, spells and rituals. |
+| Wildlife | 17 | New animals and monsters from every corner of the world. |
+| Just Dire Things | 56 | Living goo, four new metals, time crystals, portal guns and handy machines. |
+| Utilities | 22 | Handy gadgets: time bottles, pylons, mob plates and energy meters. |
+| Productive Bees | 32 | Build an apiary, breed resource bees and automate their harvest. |
+| Productive Trees | 28 | Pollinate trees, discover new species and build a productive orchard. |
+| Productive Farming | 32 | Discover crops, experiment with pollination and automate your harvest. |
+| Farming | 25 | Crops, livestock, food and a dependable farm. |
+| Mob Hunting Board | 22 | One-time contracts for overworld, Nether and End threats. |
+| Neo Vitae | 28 | Blood orbs, runes, rituals and alchemy. |
 
-Quest progress is shared per **FTB Team**. Create or join a team with `/ftbteams` or the team button in your inventory. Everyone in a team shares quest completion, so you can split up and work on different chapters.
+## Mastery
 
-## Rewards
+Complete a chapter's required quests to earn mastery. Optional quests do not block completion. Progress follows your FTB Quests team.
 
-Finished quests give XP, items or a roll on a **reward table**. Click a reward to claim it, or use **Claim All** at the bottom right of the chapter. Some quests let you **choose** an item from a table instead of rolling a random one.
+- /mastery: your mastered chapters, in colour.
+- /mastery player <player>: another online player.
+- /mastery chapter ae2: online masters and completed teams, including offline teams.
+- /mastery list: all chapter keys.
 
-| Table | Typical contents |
-|---|---|
-| Common Loot | Iron, copper, coal, bread, torches, arrows, XP bottles |
-| Uncommon Loot | Gold, redstone, lapis, a diamond, ender pearls, Inferium essence |
-| Rare Loot | Diamonds, emeralds, golden apples, Prudentium essence, gem dust, blaze rods, 10 levels |
-| Epic Loot | Netherite, diamond blocks, enchanted golden apples, totems, Imperium essence, Sigils of Socketing, a Nether Star, an Elytra, 20 levels |
-| Engineer's Crate | Mekanism circuits, alloys, steel and upgrades; certus, fluix and silicon; Oritech plastic |
-| Arcane Cache | Apotheosis gem dust, scrap and crystal shards; Inferium essence; Salis Mundus and quicksilver |
-| Angler's Catch | Worms, fillets, fishing line, hooks, fishing boxes and treasure, Neptunium nuggets |
-| Sky Treasure | Ambrosium, skyroot, zanite, blueberries, aerclouds, glint coins, Gravitite plate |
-| Twilight Spoils | Ironwood, steeleaf, torchberries, raven feathers, armor shards, knightmetal, Charm of Life, Fiery ingot |
-| Space Salvage | Titanium, desh, rocket fuel, moon berries, silicon, meteorite, Novite |
-| Allthemodium Hoard | Allthemodium, Vibranium and Unobtainium nuggets and raw ore, ATM apples and carrots, ancient debris |
+All commands work without OP. Welcome includes an explanation quest. See [Mastery](Mastery).
 
-## The chapters
+## Detection and rewards
 
-| Group | Chapter | Quests | What it covers |
-|---|---|---|---|
-| Start | Welcome to GSPack | 9 | How the quest book, rewards and the pack work |
-| Start | Getting Started | 52 | Vanilla progression: first tools, the Nether, the End, the Wither |
-| Start | GSPack Progression | 27 | A map of the whole pack: three roads (Technology, Magic, Exploration) that meet at Extended Crafting and lead to the trophy. This chapter shows its dependency lines. |
-| Technology | Mekanism | 79 | Ore processing up to 5x, power, logistics, reactors, the MekaSuit, Mekanism Extras tiers |
-| Technology | Applied Energistics 2 | 77 | Digital storage, channels, autocrafting, P2P, Advanced AE and the AE2 add-ons |
-| Technology | Oritech | 65 | Animated machines, addons, lasers, augments, particle physics |
-| Technology | Tinkers' Construct | 43 | The smeltery, casting, modular tools and alloys |
-| Technology | LTX Industries | 51 | Chemistry, ore processing, fabrication, turrets, Epsilon gear |
-| Technology | Railcraft Reborn | 19 | Steel, tracks, steam boilers, locomotives and signals |
-| Technology | Utilities | 12 | Time in a Bottle, Pylons, Dark Utilities, Energy Meter, Potions Master |
-| Technology | Just Dire Things | 56 | Goo, Ferricore, Blazegold, Celestigem and Eclipse Alloy, fluids and time crystals, machines, abilities and wands |
-| Magic & Farming | Mystical Agriculture | 45 | Essence tiers, the Infusion Altar, gear and Awakening |
-| Magic & Farming | Seed Codex | 153 | A quest for every seed you can grow in GSPack |
-| Magic & Farming | Apotheosis | 51 | Enchanting stats, affix loot, gems, adventure, spawners |
-| Magic & Farming | Thaumaturge | 68 | Aspects, vis, essentia, infusion, golems and the eldritch |
-| Magic & Farming | Equivox | 49 | EMC, transmutation, Dark and Red Matter |
-| Magic & Farming | Roots Classic | 16 | Herbs, powders, spells and rituals |
-| Magic & Farming | EvilCraft | 18 | Blood, spirits, werewolves and brooms |
-| Exploration | Allthemodium | 39 | Allthemodium, Vibranium and Unobtainium, the Mining Dimension, The Other and The Beyond |
-| Exploration | Aquaculture 2 | 48 | Rods, tackle, bait and fish from every biome |
-| Exploration | The Aether II | 76 | Floating islands, metals, creatures, ruins and biomes |
-| Exploration | The Twilight Forest | 72 | The boss path from the Naga to the Snow Queen and beyond |
-| Exploration | Stellaris | 70 | Fuel, space suits, rockets, orbit and the Moon |
-| Exploration | Dungeons & Structures | 98 | Dungeons, temples, towns and ruins from the worldgen mods |
-| Exploration | Wildlife | 17 | Living Things animals and the Variants & Ventures monsters |
-| Storage & Building | Storage | 63 | Sophisticated Storage, backpacks, drawers, Tom's Storage, pipes, magnets, DimStorage and compressed blocks |
-| Storage & Building | Building | 37 | Construction tools, Macaw's furniture, roofs and windows, Rechiseled, FramedBlocks |
-| Endgame | Endgame: Infinity | 28 | The five cores, the Creative Singularity, creative items, the Trophy of Infinity |
-| Endgame | Trophy Checklist | 46 | Every ingredient of the Trophy of Infinity with the amount needed, on rings around the trophy like its 9x9 recipe |
-
-Details per chapter: [Chapter Guide](Chapter-Guide).
-
-## The Seed Codex
-
-The Seed Codex lists every Mystical Agriculture seed that loads in GSPack, grouped into sections: Elemental, Tier 1 to 6, Mobs, Metals, Alloys, Gems, Mekanism, AE2, Ender IO, Tinkers, Twilight, Powah, Soulium, Allthemodium and Ores From Other Mods. The Allthemodium seeds and the 16 mod-ore seeds (Stellaris, The Aether II, EvilCraft, LTX Industries, Occultism, AllTheOres, Just Dire Things and Aquaculture metals) are GSPack's own crops, see [KubeJS Additions](KubeJS-Additions#extra-mystical-agriculture-crops). Seeds are crafted on the Infusion Altar. Crops for mods that aren't in the pack are disabled, so they don't appear.
-
-## Missing quest progress or textures?
-
-- After the pack updates the quest book, run `/ftbquests reload` (operator) if quests look outdated.
-- Press **F3 + T** to reload textures if chapter banners or icons are missing.
-- Quest IDs are generated from fixed quest keys, so **updating the quest book keeps your progress**.
+Common material tasks accept matching mod materials through tags. Requirements of exactly 16 were reduced to one. The eleven reward tables contain 69 additional entries. Seed Codex lines are hidden; Trophy Checklist keeps its dedicated layout.

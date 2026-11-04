@@ -3,12 +3,14 @@
 **Playing**
 - [Getting Started](Getting-Started)
 - [Quest Book](Quest-Book)
+- [Mastery](Mastery)
 - [Chapter Guide](Chapter-Guide)
 - [Dimensions](Dimensions)
 - [Endgame Guide](Endgame-Guide)
 
 **The pack**
 - [KubeJS Additions](KubeJS-Additions)
+- [EMC Policy](EMC-Policy)
 - [Pack Customizations](Pack-Customizations)
 - [Mod List](Mod-List)
 
