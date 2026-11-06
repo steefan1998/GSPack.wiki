@@ -1,10 +1,16 @@
+## 0.8 script and recipe organization
+
+Mars, Cores and Trophy scripts are grouped under `startup_scripts/gspack/` and `server_scripts/gspack/`. Trophy registration is in `gspack/trophy/block.js`; its recipe is in `gspack/trophy/recipe.js`. Native resource archives `kubejs/assets/gspack_{mars,cores,trophy}.zip` carry their assets; readable sources are in `kubejs/feature_assets/`. Legacy flat script paths are inactive upgrade placeholders.
+
+Core recipes use powered combination crafting and Elite Tables. Creative Singularity uses Powah Energizing with the five cores and 1 billion FE. See [Endgame Guide](Endgame-Guide) for current methods and [Mars](Mars) for the new exploration route. Potions Master includes 66 native ore sights; both clients and servers need the supplied configs and a full restart.
+
 GSPack uses **[KubeJS](https://kubejs.com/)** to add its own items and recipes. This page lists everything the pack's scripts add or change, so you know what's custom to GSPack and what comes from the mods themselves. Every changed item has a dark aqua **GSPack:** tooltip that tells you to check JEI.
 
 | Script | Type | What it does |
 |---|---|---|
-| [`startup_scripts/gspack_endgame_items.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/startup_scripts/gspack_endgame_items.js) | Startup | Registers the 7 endgame items |
+| [`startup_scripts/gspack/cores/items.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/startup_scripts/gspack/cores/items.js) | Startup | Registers five cores and Creative Singularity; the Trophy is registered separately as a block item |
 | [`startup_scripts/gspack_crux_blocks.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/startup_scripts/gspack_crux_blocks.js) | Startup | Registers the Allthemodium, Vibranium and Unobtainium Crux blocks |
-| [`server_scripts/gspack_endgame_recipes.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_endgame_recipes.js) | Server | Cores, Creative Singularity, 17 creative items, the trophy, the Ultimate Singularity and recipes for 17 items that had none |
+| [`server_scripts/gspack/cores/recipes.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack/cores/recipes.js) | Server | Cores, powered crafting, creative items, Ultimate Singularity and missing-item recipes; Trophy crafting is separate |
 | [`server_scripts/gspack_crossmod_recipes.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_crossmod_recipes.js) | Server | Cross-mod recipes, pricier Extended Crafting tables and Equivox, late-game items moved to Extended Crafting tables |
 | [`server_scripts/gspack_allthemodium_alloys.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_allthemodium_alloys.js) | Server | Alloy fusing in a crafting table, and the alloy tools |
 | [`server_scripts/gspack_mystical_seeds.js`](https://github.com/steefan1998/GSPack/blob/main/kubejs/server_scripts/gspack_mystical_seeds.js) | Server | Essence recipes for GSPack's 19 extra crops, and the crux recipes |

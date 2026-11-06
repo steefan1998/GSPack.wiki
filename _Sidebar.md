@@ -6,6 +6,7 @@
 - [Chapter Mastery](Mastery)
 - [Chapter Guide](Chapter-Guide)
 - [Dimensions](Dimensions)
+- [Mars](Mars)
 - [Endgame Guide](Endgame-Guide)
 
 **The pack**

@@ -249,3 +249,7 @@ Craft five cores, combine them into a **Creative Singularity**, use singularitie
 
 ### Trophy Checklist
 A quest for **every ingredient** of the Trophy of Infinity, with the amount you need. It's laid out as a target, like the 9x9 recipe: the trophy in the middle, then rings for the Extended Crafting and compressed materials, the eight creative items, the capstone item of 20 mods, and the eight Twilight Forest boss trophies. The trophy quest in the middle unlocks when every ingredient is done.
+
+## New in 0.8
+
+The Bumblezone and Colossal Reactors have dedicated chapters. Five separate Core chapters track technological, arcane, verdant, dimensional and cosmic ingredients. Cores and Endgame are the last categories. The Stellaris chapter adds Mars research, oxygen settlements, ice and camps; To Orbit is optional. See [Quest Book](Quest-Book) for all 43 chapter counts and [Endgame Guide](Endgame-Guide) for current crafting methods.

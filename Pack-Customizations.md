@@ -73,3 +73,9 @@ Structure mods are tuned through **Cristel Lib** (`config/cristellib/`), with a 
 ## Client defaults
 
 The pack ships default settings for **Jade** (the "what am I looking at" overlay), **JEI** and others. Change them in-game as you like. **Default Options** applies the pack's defaults only when an option file doesn't exist yet, so it doesn't overwrite your own settings.
+
+## Automatic seasonal and holiday menus (0.8)
+
+Four seasonal backgrounds follow the local date while retaining the original logo. Christmas runs throughout December, Halloween October 17–31, and the GSPack birthday is November 2. Easter, New Year and Valentine’s Day have holiday layouts. April 1 uses the SGPack April Fools logo. Holidays take priority over seasonal layouts. The game window title is GSPack.
+
+Waystones travel within the same dimension costs no XP; interdimensional rules and cooldowns remain. Thaumaturge taint spread and Flux-triggered outbreaks are disabled; existing taint and Warp remain.

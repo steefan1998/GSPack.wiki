@@ -138,3 +138,9 @@ It always shows a dry run first and asks before it writes anything. Not using th
 - It works on any old world: the id tables are built in, so the world doesn't need a GSPack 0.5 `kubejs` folder next to it.
 - It refuses to run while the world is in use. Every file it changes is copied to `world/gspack-convert-backup` first; delete that folder once the world works.
 - Make a normal backup of the world before you start anyway.
+
+## Updating to 0.8: script folders
+
+Stop the server and back up before updating. A folder-merging update can leave retired flat KubeJS scripts beside the new `gspack/cores`, `gspack/mars` and `gspack/trophy` scripts. This causes duplicate declarations or registrations. Current configuration sources include inactive compatibility files at fourteen retired script paths. Install the complete supplied script folders; do not mix old and new active copies. Preserve the world and player data.
+
+If startup reports `redeclaration of const GSPACK_ENDGAME_ITEMS`, inspect `logs/kubejs/startup.log`. Back up the two script folders outside `kubejs`, then replace them with the complete matching pack export. Fully restart. This is an installation mismatch, not a separate 0.8.1 release.

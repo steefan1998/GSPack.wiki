@@ -30,7 +30,7 @@ Each metal needs the pickaxe of the previous one: netherite → Allthemodium →
 |---|---|
 | **Allthemodium** | The Overworld's **Deep Dark** biome (below Y 10, on cave ceilings), the **Mining Dimension** (Y 65–247) and **The Other** |
 | **Vibranium** | **The Nether** (on cave ceilings, Y 64–127) and **The Other** (in ancient stone) |
-| **Unobtainium** | **The End**, only in the **End Highlands** biome: the big outer islands, reached through an End Gateway after the dragon fight. It sits in end stone near the island surface. |
+| **Unobtainium** | **The End**, in the **End Highlands** biome, with an additional rare source on [Mars](Mars): the big outer islands, reached through an End Gateway after the dragon fight. It sits in end stone near the island surface. |
 
 Nullscape changes how the outer End looks, but the End Highlands are still there.
 
@@ -40,7 +40,7 @@ Bosses must be defeated in order: Naga, Lich, Minoshroom, Hydra, Knight Phantoms
 ### The Aether II
 Falling off an island drops you into the void, or back to the Overworld if you're lucky. Carry **Cold Aerclouds** to break your fall and make a **glider** as soon as you can. The Aether II is still in alpha, so some things may change between updates.
 
-### Stellaris (Orbit and the Moon)
+### Stellaris (Orbit, the Moon and Mars)
 - You need a full **space suit** with an **oxygen module**. Watch your oxygen at all times.
 - The Moon has low gravity, no air, **desh** and **Novite**, moon villages and dangerous creatures. Lunar parasites infect you: make a **vaccine** in the Laboratory.
 - The Moon Dungeon holds the **Heart of Luna** and the **Star Crawler Queen**, whose trophies are needed for the [Cosmic Core](Endgame-Guide#cosmic-core).
@@ -59,3 +59,7 @@ The Overworld and other dimensions are changed by several worldgen mods:
 - **Nullscape**: a new look for the outer End islands
 
 The [Dungeons & Structures](Chapter-Guide#dungeons--structures) chapter has a quest for each structure type.
+
+## Mars in 0.8
+
+See the [Mars guide](Mars) for space equipment, ice biomes, rare ores, research relics, oxygen villages and alien pillager encounters.

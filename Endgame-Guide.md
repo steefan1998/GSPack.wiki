@@ -1,96 +1,42 @@
-The final goal of GSPack is the **Trophy of Infinity**. To get it, you master every pillar of the pack: technology, magic, farming, exploration and space.
-
-The path:
-
-```
- 5 pillars  ──►  5 Cores  ──►  Creative Singularity  ──►  Creative items + Ultimate Singularity  ──►  Trophy of Infinity
-```
-
-All items and recipes on this page are added by GSPack with KubeJS (see [KubeJS Additions](KubeJS-Additions)). You can always look them up in JEI.
-
-## Unlocking the Endgame chapter
-
-The **Endgame: Infinity** chapter is open from the start, like every chapter: its first quest has no requirements. Each core quest also needs the final quests of the matching chapters. The recipes themselves work at any time, but the quest book shows you what to aim for. The **GSPack Progression** chapter shows the whole road to the trophy, and the **Trophy Checklist** chapter tracks every ingredient.
+The final goal is the **Trophy of Infinity**, a placeable 3D trophy. Build five cores, combine them into Creative Singularities, and craft the creative items and Ultimate Singularity needed for the final recipe. Use JEI for exact quantities and the **Trophy Checklist** for ingredient tracking.
 
 ## The five cores
 
-Each core uses the hardest items from one pillar of the pack. Recipes are 3x3 shaped recipes in a normal crafting table. In the grids below, the letters match the legend.
+Each core has its own quest chapter in the Cores category. The previous Core and Trophy textures are retained; Creative Singularity has a 32-frame 16px animation. Item and recipe IDs remain stable.
+
+| Core | Crafting method | Main progression |
+|---|---|---|
+| Technological | Extended Crafting combination multiblock; 250 million FE | Mekanism, Oritech, Advanced AE, AE2 and Powah |
+| Arcane | Elite Crafting Table, 7x7 | Thaumaturge, Apotheosis, Equivox, Occultism, Roots Classic and EvilCraft |
+| Verdant | Elite Crafting Table, 7x7 | Mystical Agriculture, Productive Trees, Productive Farming, Aquaculture and ordinary crops |
+| Dimensional | Elite Crafting Table, 7x7 | The Bumblezone, The Aether II and The Twilight Forest |
+| Cosmic | Elite Crafting Table, 7x7 | Lunar trophies, Stellaris modules, Nitro power and Mars research |
 
 ### Technological Core
-Antimatter, AI and quantum processing in one.
 
-```
-A B A      A = Antimatter Pellet (Mekanism)
-C D C      B = Super AI Chip (Oritech)
-A B A      C = Quantum Processor (Advanced AE)
-           D = Infinite Control Circuit (Mekanism Extras)
-```
-
-**Quest unlocks after:** *To Infinity* and *Supercritical Phase Shifter* (Mekanism), *Advanced Computing* (Oritech), *Advanced AE* (AE2).
+Put a Quantum Core in the central Crafting Core. Place **24 pedestals around the perimeter of a 7x7 area**, at the same height as the core. Supply the recipe's eight technology ingredients, eight Elite Components, four Double Compressed Osmium Blocks and four Black Iron Blocks. Supply **250,000,000 FE**, with a recipe power rate of 25,000. See JEI for each pedestal ingredient.
 
 ### Arcane Core
-Void metal, red matter and godforged pearls.
 
-```
-A B A      A = Void Metal (Thaumaturge)
-C D C      B = Godforged Pearl (Apotheosis)
-A B A      C = Red Matter Block (Equivox)
-           D = Primordial Pearl (Thaumaturge)
-```
-
-**Quest unlocks after:** *Primordial Pearl* (Thaumaturge), *Godforged* (Apotheosis), *Red Matter* (Equivox), *Awakened Supremium* (Mystical Agriculture).
+The magic route combines Void Metal, a Primordial Pearl, a Godforged Pearl, Red Matter Blocks, an Occultism Tier 4 Storage Stabilizer, a Crystal Staff, a Dark Power Gem Block and a Klein Star Omega. Elite Components and Black Iron form the outer frame.
 
 ### Verdant Core
-The essence of everything that grows, and everything that swims.
 
-```
-A B A      A = Insanium Gemstone Block (Mystical Agradditions)
-C D C      B = Nether Star Seeds (Mystical Agriculture)
-A B A      C = Neptunium Block (Aquaculture 2)
-           D = Unobtainium Seeds (GSPack crop, Seed Codex)
-```
-
-**Quest unlocks after:** *Insanium* (Mystical Agriculture), the *Nether Star* and *Unobtainium* seeds (Seed Codex), *Neptunium* (Aquaculture).
+The 7x7 recipe combines **25 farming ingredients**: nine special milestones such as Unobtainium Seeds, Insanium, a Time Traveller Sapling, a Farm Controller and Neptunium, plus sixteen ordinary and Productive Farming crops. See JEI for the full harvest and quantities. Allthemodium-family crops retain their crux requirements and do not produce bonus seeds.
 
 ### Dimensional Core
-Trophies and metals from the far-away worlds.
 
-```
-A B A      A = Unobtainium-Vibranium Alloy Block (Allthemodium)
-C D C      B = Snow Queen Trophy (Twilight Forest)
-A E A      C = Gravitite Block (Aether II)
-           D = Piglich Heart Block (Allthemodium)
-           E = Ur-Ghast Trophy (Twilight Forest)
-```
-
-**Quest unlocks after:** *Unobtainium Ingot* and *The Piglich* (Allthemodium), *The Ur-Ghast* and *The Snow Queen* (Twilight Forest), *Gravitite* (Aether II).
-
-Tip: GSPack lets you fuse Unobtainium and Vibranium into the alloy in a crafting table. See [Allthemodium alloys](KubeJS-Additions#allthemodium-alloys-and-alloy-tools).
+Combine Twilight Forest Hydra, Ur-Ghast and Snow Queen trophies with Aether Gravitite, Zanite and Valkyrie Wings, plus Bumblezone Royal Jelly, Essence of the Bees and Glistering Honey Crystal.
 
 ### Cosmic Core
-Forged from the bosses of the Moon.
 
-```
-A C A      A = Novite Block (Stellaris)
-B D B      B = Star Crawler Queen Trophy (Stellaris)
-A C A      C = Heart of Luna Trophy (Stellaris)
-           D = Nether Star
-```
-
-**Quest unlocks after:** *Heart of Luna*, *Star Crawler Queen* and *Novite* (Stellaris).
+The recipe combines both lunar boss trophies, Stellaris modules, Novite, Astrum Vitreus, a Space Station Blueprint, a Nitro Energy Cell and a **Martian Navigation Core**. Find a Martian Research Relic in a Mars research dome and use the Advanced Crafting Table to make the Navigation Core. See [Mars](Mars).
 
 ## The Creative Singularity
 
-All five cores, collapsed into one point.
+Use a **Powah Energizing Orb** with one of each of the five cores and **1,000,000,000 FE**. Nitro Energizing Rods supply power externally: rods are not ingredients. Nether Stars and Nether Star Blocks are not consumed in this recipe.
 
-```
-N T N      N = Nether Star
-A D V      T = Technological Core     A = Arcane Core
-N C N      D = Dimensional Core       V = Verdant Core
-           C = Cosmic Core
-```
-
-**Every creative item needs one singularity**, and the trophy needs another, so you need **several sets of cores**. Automate each pillar before you start crafting creative items.
+You need repeated sets of cores for creative items and the trophy. Plan automation before making the final batch.
 
 ## Extended Crafting tables
 

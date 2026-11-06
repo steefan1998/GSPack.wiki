@@ -1,6 +1,6 @@
 # Chapter Mastery
 
-Available in **GSPack 0.7**. Mastery recognises completing every required quest in a chapter. Everyone can use the commands **without OP**. The optional **Chapter Mastery** quest in **Welcome to GSPack** explains the feature in-game.
+Available since **GSPack 0.7**, expanded for **0.8**. Mastery recognises completing every required quest in a chapter. Everyone can use the commands **without OP**. The optional **Chapter Mastery** quest in **Welcome to GSPack** explains the feature in-game.
 
 ## Your overview
 
@@ -56,7 +56,7 @@ Changing teams, resetting quests or adding required quests in a pack update can 
 
 ## Chapter keys
 
-GSPack 0.7 includes these 36 keys. Use `/mastery list` for the list installed on your server.
+GSPack 0.8 includes these 43 keys. Use `/mastery list` for the installed catalogue.
 
 | Chapter | Key |
 |---|---|
@@ -64,38 +64,45 @@ GSPack 0.7 includes these 36 keys. Use `/mastery list` for the list installed on
 | Getting Started | `basics` |
 | GSPack Progression | `progression` |
 | Mekanism | `mekanism` |
+| Colossal Reactors | `colossalreactors` |
 | Applied Energistics 2 | `ae2` |
 | Extended Crafting | `extendedcrafting` |
 | Oritech | `oritech` |
-| Mystical Agriculture | `mystical` |
-| Seed Codex | `seeds` |
-| Apotheosis | `apotheosis` |
-| Thaumaturge | `thaumaturge` |
-| Equivox | `equivox` |
-| Allthemodium | `allthemodium` |
-| Aquaculture 2 | `aquaculture` |
-| The Aether II | `aether` |
-| The Twilight Forest | `twilight` |
-| Stellaris | `stellaris` |
-| Storage | `storage` |
-| Building | `building` |
-| Endgame: Infinity | `endgame` |
-| Trophy Checklist | `trophy` |
-| Dungeons & Structures | `dungeons` |
 | Tinkers' Construct | `tinkers` |
 | LTX Industries | `ltx` |
 | Railcraft Reborn | `railcraft` |
+| Just Dire Things | `justdirethings` |
+| Utilities | `utilities` |
+| Thaumaturge | `thaumaturge` |
+| Equivox | `equivox` |
+| Apotheosis | `apotheosis` |
 | Roots Classic | `roots` |
 | EvilCraft | `evilcraft` |
-| Utilities | `utilities` |
-| Just Dire Things | `justdirethings` |
-| Wildlife | `wildlife` |
+| Neo Vitae | `neovitae` |
+| Farming | `farming` |
+| Mystical Agriculture | `mystical` |
+| Seed Codex | `seeds` |
 | Productive Bees | `productivebees` |
 | Productive Trees | `productivetrees` |
 | Productive Farming | `productivefarming` |
-| Farming | `farming` |
+| Aquaculture 2 | `aquaculture` |
+| Allthemodium | `allthemodium` |
+| The Aether II | `aether` |
+| The Bumblezone | `bumblezone` |
+| The Twilight Forest | `twilight` |
+| Stellaris | `stellaris` |
+| Dungeons & Structures | `dungeons` |
+| Wildlife | `wildlife` |
 | Mob Hunting Board | `hunting` |
-| Neo Vitae | `neovitae` |
+| Storage | `storage` |
+| Building | `building` |
+| Technological Core | `core_tech` |
+| Arcane Core | `core_arcane` |
+| Verdant Core | `core_verdant` |
+| Dimensional Core | `core_dimensional` |
+| Cosmic Core | `core_cosmic` |
+| Endgame: Infinity | `endgame` |
+| Trophy Checklist | `trophy` |
 
 ## Troubleshooting
 
